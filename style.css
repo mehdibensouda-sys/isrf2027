@@ -1,7 +1,7 @@
 /* ==========================================================================
    ISRF 2027 — OECD Events Design System (Carbon-Copy Architecture)
    Adapted to ISRF fresh palette:
-   Navy #0F1F42 | Blue #1B437A | Primary #156DF9 | Sky #5CA8FF
+   Navy #0F1F42 | Blue #1B437A | Primary #156DF9 | Sky #93C5FD
    Teal #0E7465 | Light #F0F4F8 | Border #DEE3E9 | Body #263244
    Fonts: Noto Sans Display (900/300) + Noto Sans + IBM Plex Sans Arabic
    ========================================================================== */
@@ -11,7 +11,7 @@
   --oecd-blue: #1b437a;
   --oecd-primary: #156df9;
   --oecd-primary-hover: #0660ef;
-  --oecd-sky: #5ca8ff;
+  --oecd-sky: #93c5fd;
   --oecd-teal: #0e7465;
   --oecd-teal-bg: #e8f4f2;
   --oecd-light: #f0f4f8;
@@ -618,6 +618,22 @@ main {
   will-change: transform;
 }
 
+#home .hero-bg-media {
+  left: 26%;
+  right: 0;
+  background-position: 36% 52%;
+}
+
+html[dir="rtl"] #home .hero-bg-media {
+  left: 0;
+  right: 26%;
+  background-position: 64% 52%;
+}
+
+#home .hero-bg-tint {
+  background: rgba(21, 109, 249, 0.2);
+}
+
 .hero-bg-tint {
   position: absolute;
   inset: 0;
@@ -631,12 +647,12 @@ main {
   position: absolute;
   inset: 0;
   z-index: 2;
-  background: linear-gradient(to right, #0f1f42 46%, rgba(15, 31, 66, 0.24) 100%);
+  background: linear-gradient(to right, #0f1f42 39%, rgba(15, 31, 66, 0.48) 54%, rgba(15, 31, 66, 0.1) 100%);
   pointer-events: none;
 }
 
 html[dir="rtl"] .hero-bg-mask {
-  background: linear-gradient(to left, #0f1f42 46%, rgba(15, 31, 66, 0.24) 100%);
+  background: linear-gradient(to left, #0f1f42 39%, rgba(15, 31, 66, 0.48) 54%, rgba(15, 31, 66, 0.1) 100%);
 }
 
 .workshop-bg-mask {
@@ -2615,6 +2631,13 @@ html.sr-ready .sr-reveal[data-sr-delay="2"] {
     font-size: 0.84rem;
     overflow-wrap: break-word;
     word-break: normal;
+  }
+
+  #home .hero-bg-media,
+  html[dir="rtl"] #home .hero-bg-media {
+    left: 0;
+    right: 0;
+    background-position: 54% 52%;
   }
 
   .hero-bg-mask,

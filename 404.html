@@ -6,7 +6,7 @@
   <base href="/">
   <title>ISRF 2027 — Innovation for a Sustainable and Resilient Future</title>
   <meta name="description" content="ISRF 2027: 1st International Conference on Innovation for a Sustainable and Resilient Future (2–3 April 2027, ENCG Fez, Morocco) and 2nd Edition Workshop in conjunction with SEIT 2027 (July 27–29, 2027, Istanbul, Türkiye).">
-  <meta name="theme-color" content="#18325e">
+  <meta name="theme-color" content="#14335e">
   <meta property="og:type" content="website">
   <meta property="og:title" content="ISRF 2027 — Innovation for a Sustainable and Resilient Future">
   <meta property="og:description" content="1st Edition: 2–3 April 2027, ENCG Fez, USMBA, Morocco | 2nd Edition: July 27–29, 2027, Istanbul, Türkiye (Hybrid, in conjunction with SEIT 2027).">
@@ -17,13 +17,13 @@
   <link rel="icon" type="image/svg+xml" href="assets/images/isrf-logo.svg?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Display:wght@300;400;700;900&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=24">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to main content</a>
 
-  <!-- Top Institutional Bar -->
+  <!-- Top Institutional Strip (USMBA / ENCG Fez) -->
   <div class="top-bar" id="top-bar">
     <div class="container top-bar-inner">
       <div class="institutional-strip">
@@ -32,36 +32,16 @@
     </div>
   </div>
 
-  <!-- Sticky Main Navigation -->
+  <!-- OECD-Style Deep Navy Sticky Header -->
   <header class="site-header" id="site-header">
-    <div class="container nav-shell">
-      <div class="nav-brand-row">
-        <a href="/" class="brand-link" data-nav-target="home" aria-label="ISRF Home">
+    <div class="oecd-container header-inner">
+      <a href="/" class="brand-link" data-nav-target="home" aria-label="ISRF Home">
+        <span class="brand-pill">
           <img src="assets/images/isrf-logo.svg?v=2" alt="ISRF — Innovation for a Sustainable and Resilient Future" class="brand-logo">
-        </a>
+        </span>
+      </a>
 
-        <div class="header-date-meta" id="header-date-pill">
-          <span id="header-date-text" data-i18n="topbar.datePlace">2–3 April 2027 · Fez, Morocco</span>
-        </div>
-
-        <div class="nav-controls">
-          <div class="lang-switcher" role="group" aria-label="Language selector">
-            <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
-            <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
-            <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
-          </div>
-
-          <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
-            <span class="menu-bar"></span>
-            <span class="menu-bar"></span>
-            <span class="menu-bar"></span>
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-      <div class="nav-shell nav-strip-inner">
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
         <ul class="nav-list">
           <li><a href="/" class="nav-link is-active" data-nav-target="home" data-i18n="nav.home">Home</a></li>
           <li><a href="/about" class="nav-link" data-nav-target="about" data-i18n="nav.about">About</a></li>
@@ -71,10 +51,26 @@
           <li><a href="/registration" class="nav-link" data-nav-target="registration" data-i18n="nav.registration">Registration</a></li>
           <li><a href="/location" class="nav-link" data-nav-target="location" data-i18n="nav.location">Venue</a></li>
           <li><a href="/cmt-statement" class="nav-link" data-nav-target="cmt-statement" data-i18n="nav.cmt">CMT Statement</a></li>
-          <li><a href="/edition-2-istanbul" class="nav-link nav-link-highlight" data-nav-target="edition-2-istanbul" data-i18n="nav.edition2">2nd Edition (Istanbul)</a></li>
+          <li class="nav-mobile-ed2"><a href="/edition-2-istanbul" class="nav-link nav-link-ed2-mobile" data-nav-target="edition-2-istanbul" data-i18n="nav.edition2">2nd Edition (Istanbul)</a></li>
         </ul>
+      </nav>
+
+      <div class="nav-controls">
+        <a href="/edition-2-istanbul" class="nav-link nav-ed2-btn" data-nav-target="edition-2-istanbul" data-i18n="nav.edition2">2nd Edition (Istanbul)</a>
+
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
+          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
       </div>
-    </nav>
+    </div>
   </header>
 
   <main id="main-content">
@@ -83,18 +79,25 @@
     <!-- ================================================================== -->
     <div id="edition-1-view" class="edition-view">
 
-      <!-- HOME: COMPACT INSTITUTIONAL BANNER -->
-      <section id="home" class="hero-section" data-page-section="home">
+      <!-- HOME: OECD-STYLE "SHOUT" HERO -->
+      <section id="home" class="oecd-shout-hero" data-page-section="home">
         <div class="hero-bg-media" style="background-image: url('assets/images/fez-bg-1.jpg');" aria-hidden="true"></div>
-        <div class="hero-bg-overlay" aria-hidden="true"></div>
+        <div class="hero-bg-tint" aria-hidden="true"></div>
+        <div class="hero-bg-mask" aria-hidden="true"></div>
 
-        <div class="container hero-inner">
+        <div class="oecd-container hero-inner">
+          <nav class="oecd-crumb" aria-label="Breadcrumb">
+            <span>ISRF 2027</span>
+            <span class="crumb-sep" aria-hidden="true">›</span>
+            <span class="crumb-current" data-i18n="hero.crumb">1st Edition · Fez, Morocco</span>
+          </nav>
+
           <div class="hero-content">
-            <h1 class="hero-title">ISRF 2027</h1>
-            <p class="hero-subtitle" data-i18n="hero.subtitle">1st International Conference on Innovation for a Sustainable and Resilient Future</p>
-            <p class="hero-meta-line">
+            <h1 class="oecd-hero-title">ISRF 2027</h1>
+            <p class="oecd-hero-subtitle" data-i18n="hero.subtitle">1st International Conference on Innovation for a Sustainable and Resilient Future</p>
+            <p class="oecd-hero-meta">
               <span data-i18n="hero.dates">2–3 April 2027</span>
-              <span class="meta-sep" aria-hidden="true">|</span>
+              <span class="meta-dot" aria-hidden="true">•</span>
               <span data-i18n="hero.venue">ENCG of Fez, USMBA, Fez, Morocco</span>
             </p>
             <div class="hero-actions">
@@ -105,7 +108,7 @@
                   <polyline points="7 7 17 7 17 17"></polyline>
                 </svg>
               </a>
-              <a href="assets/files/Call-for-Papers-ISRF-2027-Fez.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-lg">
+              <a href="assets/files/Call-for-Papers-ISRF-2027-Fez.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-subtle-inverse btn-lg">
                 <span data-i18n="hero.ctaCfp">Call for Papers (PDF)</span>
               </a>
             </div>
@@ -113,159 +116,215 @@
         </div>
       </section>
 
-      <!-- HOME: CLASSIC 2-COLUMN ACADEMIC CONFERENCE PORTAL -->
-      <section class="section home-portal-section" data-page-section="home" aria-label="Conference Overview and Dates">
-        <div class="container portal-grid">
-          <!-- Main Column (~66%) -->
+      <!-- OECD SIGNATURE "AVAILABLE IN" BAR -->
+      <div class="oecd-lang-bar" data-page-section="home">
+        <div class="oecd-container oecd-lang-bar-inner">
+          <div class="oecd-lang-group">
+            <span class="oecd-lang-label" data-i18n="lang.availableIn">Available in:</span>
+            <button type="button" class="oecd-lang-chip lang-btn is-active" data-lang="en" aria-pressed="true">English</button>
+            <button type="button" class="oecd-lang-chip lang-btn" data-lang="fr" aria-pressed="false">français</button>
+            <button type="button" class="oecd-lang-chip lang-btn" data-lang="ar" aria-pressed="false">العربية</button>
+          </div>
+          <span class="oecd-bar-date" id="header-date-pill">
+            <span id="header-date-text" data-i18n="topbar.datePlace">2–3 April 2027 · Fez, Morocco</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- HOME: OECD 2-COLUMN CONTENT PORTAL -->
+      <section class="oecd-section home-portal-section" data-page-section="home" aria-label="Conference Overview and Dates">
+        <div class="oecd-container portal-grid">
+          <!-- Main Column -->
           <div class="portal-main">
             <div class="portal-block">
-              <h2 class="portal-heading" data-i18n="home.overview.title">About the Conference</h2>
+              <h2 class="oecd-section-title" data-i18n="home.overview.title">About the Conference</h2>
               <p class="body-para" data-i18n="home.overview.p1">The 1st International Conference on Innovation for a Sustainable and Resilient Future (ISRF 2027) will be held on 2–3 April 2027 at ENCG of Fez, Université Sidi Mohamed Ben Abdellah (USMBA), Morocco.</p>
               <p class="body-para" data-i18n="home.overview.p2">The conference accepts original full-length research papers in English (minimum 5 pages) subject to plagiarism screening and double-blind peer review across three thematic tracks:</p>
-              <ul class="portal-topics-list">
-                <li data-i18n="topics.t1.title">Topic I — Renewable Energy</li>
-                <li data-i18n="topics.t2.title">Topic II — Water</li>
-                <li data-i18n="topics.t3.title">Topic III — New Technologies</li>
-              </ul>
+
+              <div class="oecd-topic-cards">
+                <a href="/submission-process" class="oecd-card oecd-topic-card" data-nav-target="submission-process">
+                  <span class="oecd-tag" data-i18n="topics.tag1">Topic I</span>
+                  <h3 class="oecd-card-title-sm" data-i18n="home.topics.t1.name">Renewable Energy</h3>
+                  <p class="oecd-card-desc" data-i18n="home.topics.t1.sub">Solar, wind, biomass, hydrogen, smart grids &amp; energy storage</p>
+                </a>
+                <a href="/submission-process" class="oecd-card oecd-topic-card" data-nav-target="submission-process">
+                  <span class="oecd-tag" data-i18n="topics.tag2">Topic II</span>
+                  <h3 class="oecd-card-title-sm" data-i18n="home.topics.t2.name">Water</h3>
+                  <p class="oecd-card-desc" data-i18n="home.topics.t2.sub">Desalination, agricultural water, water security, hydropower &amp; WEFE nexus</p>
+                </a>
+                <a href="/submission-process" class="oecd-card oecd-topic-card" data-nav-target="submission-process">
+                  <span class="oecd-tag" data-i18n="topics.tag3">Topic III</span>
+                  <h3 class="oecd-card-title-sm" data-i18n="home.topics.t3.name">New Technologies</h3>
+                  <p class="oecd-card-desc" data-i18n="home.topics.t3.sub">Artificial intelligence, IoT, computer science, electronics, modelling &amp; sensors</p>
+                </a>
+              </div>
               <p class="portal-link-row">
-                <a href="/submission-process" class="text-link" data-nav-target="submission-process" data-i18n="home.overview.topicsLink">Full list of subtopics and submission instructions &rarr;</a>
+                <a href="/submission-process" class="oecd-inline-link" data-nav-target="submission-process" data-i18n="home.overview.topicsLink">Full list of subtopics and submission instructions →</a>
               </p>
             </div>
 
+            <!-- Keynote Speakers -->
             <div class="portal-block">
-              <h2 class="portal-heading" data-i18n="home.speakers.title">Keynote Speakers</h2>
-              <ul class="portal-list">
-                <li class="portal-list-row">
-                  <img src="assets/images/speaker-stefan-schaltegger.jpeg" alt="Prof. Stefan Schaltegger" class="portal-speaker-thumb" width="52" height="52" loading="lazy" draggable="false">
+              <div class="block-head-row">
+                <h2 class="oecd-section-title" data-i18n="home.speakers.title">Keynote Speakers</h2>
+                <a href="/speakers" class="oecd-inline-link" data-nav-target="speakers" data-i18n="home.speakers.link">View portraits and full biographies →</a>
+              </div>
+              <div class="oecd-speaker-row">
+                <a href="/speakers" class="oecd-card oecd-speaker-mini" data-nav-target="speakers">
+                  <img src="assets/images/speaker-stefan-schaltegger.jpeg" alt="Prof. Stefan Schaltegger" class="portal-speaker-thumb" width="60" height="60" loading="lazy" draggable="false">
                   <div class="portal-speaker-info">
-                    <span class="portal-item-name">Prof. Stefan Schaltegger</span>
-                    <span class="portal-item-meta" data-i18n="speakers.s1.affil">Leuphana University Lüneburg, Germany</span>
+                    <span class="oecd-tag">Keynote</span>
+                    <span class="oecd-speaker-mini-name">Prof. Stefan Schaltegger</span>
+                    <span class="oecd-meta-line" data-i18n="speakers.s1.affil">Leuphana University Lüneburg, Germany</span>
                   </div>
-                </li>
-                <li class="portal-list-row">
-                  <img src="assets/images/speaker-andrea-trianni.png" alt="Pr. Dr. Andrea Trianni" class="portal-speaker-thumb" width="52" height="52" loading="lazy" draggable="false">
+                </a>
+                <a href="/speakers" class="oecd-card oecd-speaker-mini" data-nav-target="speakers">
+                  <img src="assets/images/speaker-andrea-trianni.png" alt="Pr. Dr. Andrea Trianni" class="portal-speaker-thumb" width="60" height="60" loading="lazy" draggable="false">
                   <div class="portal-speaker-info">
-                    <span class="portal-item-name">Pr. Dr. Andrea Trianni</span>
-                    <span class="portal-item-meta" data-i18n="speakers.s2.affil">University of Technology Sydney, Australia</span>
+                    <span class="oecd-tag">Keynote</span>
+                    <span class="oecd-speaker-mini-name">Pr. Dr. Andrea Trianni</span>
+                    <span class="oecd-meta-line" data-i18n="speakers.s2.affil">University of Technology Sydney, Australia</span>
                   </div>
-                </li>
-              </ul>
-              <p class="portal-link-row">
-                <a href="/speakers" class="text-link" data-nav-target="speakers" data-i18n="home.speakers.link">View portraits and full biographies &rarr;</a>
-              </p>
+                </a>
+              </div>
             </div>
 
+            <!-- Editions (OECD 2-Column Featured Cards with Real Photos) -->
             <div class="portal-block">
-              <h2 class="portal-heading" data-i18n="editions.title">Editions</h2>
-              <div class="editions-table-wrap">
-                <table class="editions-table">
+              <h2 class="oecd-section-title" data-i18n="editions.title">Editions</h2>
+              <div class="oecd-featured-grid">
+                <article class="oecd-card oecd-featured-card">
+                  <div class="oecd-card-media">
+                    <img src="assets/images/fez-bg-3.jpg?v=2" alt="ENCG of Fez, USMBA, Morocco" loading="lazy">
+                  </div>
+                  <div class="oecd-featured-body">
+                    <span class="oecd-tag" data-i18n="editions.ed1.tag">1st Edition · Fez</span>
+                    <h3 class="oecd-card-title" data-i18n="editions.ed1.title">1st Edition (ISRF 2027)</h3>
+                    <p class="oecd-card-desc" data-i18n-html="editions.ed1.text">April 2–3, 2027 — ENCG of Fez, USMBA, Fez, Morocco.</p>
+                    <div class="oecd-card-foot">
+                      <span class="oecd-meta-line"><span data-i18n="editions.ed1.date">April 2–3, 2027</span> • Fez, Morocco</span>
+                      <a href="/submission-process" class="oecd-inline-link" data-nav-target="submission-process" data-i18n="editions.ed1.link">Submission Process</a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="oecd-card oecd-featured-card">
+                  <div class="oecd-card-media">
+                    <img src="assets/images/istanbul-bg-1.jpg" alt="Istanbul, Türkiye" loading="lazy">
+                  </div>
+                  <div class="oecd-featured-body">
+                    <span class="oecd-tag oecd-tag-teal" data-i18n="editions.ed2.tag">2nd Edition · Hybrid</span>
+                    <h3 class="oecd-card-title" data-i18n="editions.ed2.title">2nd Edition — Workshop</h3>
+                    <p class="oecd-card-desc" data-i18n-html="editions.ed2.text">July 27–29, 2027 — Istanbul, Türkiye (Hybrid), organized as an International Workshop in conjunction with <strong>SEIT 2027</strong> (<em>The 17th International Conference on Sustainable Energy Information Technology</em>): <a href="https://cs-conferences.acadiau.ca/seit-27/" target="_blank" rel="noopener noreferrer" class="inline-url">https://cs-conferences.acadiau.ca/seit-27/</a></p>
+                    <div class="oecd-card-foot">
+                      <span class="oecd-meta-line"><span data-i18n="editions.ed2.date">July 27–29, 2027</span> • Istanbul, Türkiye</span>
+                      <a href="/edition-2-istanbul" class="oecd-inline-link" data-nav-target="edition-2-istanbul" data-i18n="editions.ed2.link">View 2nd Edition (Istanbul)</a>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sidebar Column -->
+          <aside class="portal-sidebar" aria-label="Important Dates and Links">
+            <div class="oecd-side-card">
+              <div class="oecd-side-head">
+                <h2 class="oecd-side-title" id="important-dates-heading" data-i18n="dates.title">Important Dates</h2>
+              </div>
+              <div class="oecd-side-body">
+                <table class="dates-table">
                   <tbody>
-                    <tr>
-                      <th scope="row" class="editions-table-label">
-                        <span data-i18n="editions.ed1.title">1st Edition (ISRF 2027)</span>
-                        <span class="editions-table-date" data-i18n="editions.ed1.date">April 2–3, 2027</span>
-                      </th>
-                      <td>
-                        <p class="editions-table-text" data-i18n-html="editions.ed1.text">April 2–3, 2027 — ENCG of Fez, USMBA, Fez, Morocco.</p>
-                        <a href="/submission-process" class="text-link" data-nav-target="submission-process" data-i18n="editions.ed1.link">Submission Process</a>
-                      </td>
+                    <tr class="is-emphasized">
+                      <th scope="row" data-i18n="dates.item1.label">Full-length paper submission deadline</th>
+                      <td data-i18n="dates.item1.date">February 15, 2027</td>
                     </tr>
                     <tr>
-                      <th scope="row" class="editions-table-label">
-                        <span data-i18n="editions.ed2.title">2nd Edition — Workshop</span>
-                        <span class="editions-table-date" data-i18n="editions.ed2.date">July 27–29, 2027</span>
-                      </th>
-                      <td>
-                        <p class="editions-table-text" data-i18n-html="editions.ed2.text">July 27–29, 2027 — Istanbul, Türkiye (Hybrid), organized as an International Workshop in conjunction with <strong>SEIT 2027</strong> (<em>The 17th International Conference on Sustainable Energy Information Technology</em>): <a href="https://cs-conferences.acadiau.ca/seit-27/" target="_blank" rel="noopener noreferrer" class="inline-url">https://cs-conferences.acadiau.ca/seit-27/</a></p>
-                        <a href="/edition-2-istanbul" class="text-link" data-nav-target="edition-2-istanbul" data-i18n="editions.ed2.link">View 2nd Edition (Istanbul)</a>
-                      </td>
+                      <th scope="row" data-i18n="dates.item2.label">Acceptance notification</th>
+                      <td data-i18n="dates.item2.date">March 1, 2027</td>
+                    </tr>
+                    <tr>
+                      <th scope="row" data-i18n="dates.item3.label">Registration &amp; payment deadline</th>
+                      <td data-i18n="dates.item3.date">March 15, 2027</td>
+                    </tr>
+                    <tr>
+                      <th scope="row" data-i18n="dates.item4.label">Final program announcement</th>
+                      <td class="date-tba" data-i18n="dates.item4.date">To be announced</td>
+                    </tr>
+                    <tr class="is-emphasized is-conference-row">
+                      <th scope="row" data-i18n="dates.item5.label">Conference dates</th>
+                      <td data-i18n="dates.item5.date">2–3 April 2027</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
             </div>
-          </div>
 
-          <!-- Sidebar Column (~34%) -->
-          <aside class="portal-sidebar" aria-label="Important Dates and Links">
-            <div class="sidebar-box">
-              <h2 class="sidebar-heading" id="important-dates-heading" data-i18n="dates.title">Important Dates</h2>
-              <table class="dates-table">
-                <tbody>
-                  <tr class="is-emphasized">
-                    <th scope="row" data-i18n="dates.item1.label">Full-length paper submission deadline</th>
-                    <td data-i18n="dates.item1.date">February 15, 2027</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" data-i18n="dates.item2.label">Acceptance notification</th>
-                    <td data-i18n="dates.item2.date">March 1, 2027</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" data-i18n="dates.item3.label">Registration &amp; payment deadline</th>
-                    <td data-i18n="dates.item3.date">March 15, 2027</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" data-i18n="dates.item4.label">Final program announcement</th>
-                    <td class="date-tba" data-i18n="dates.item4.date">To be announced soon</td>
-                  </tr>
-                  <tr class="is-emphasized is-conference-row">
-                    <th scope="row" data-i18n="dates.item5.label">Conference dates</th>
-                    <td data-i18n="dates.item5.date">2–3 April 2027</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <div class="sidebar-box">
-              <h2 class="sidebar-heading" data-i18n="home.sidebar.linksTitle">Submission &amp; Downloads</h2>
-              <ul class="sidebar-links">
-                <li>
-                  <a href="https://cmt3.research.microsoft.com/ISRF2027" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaSubmit">Submit Paper (Microsoft CMT)</a>
-                </li>
-                <li>
-                  <a href="assets/files/Call-for-Papers-ISRF-2027-Fez.pdf" target="_blank" rel="noopener noreferrer" data-i18n="sub.cfp.title">Call for Papers — 1st Edition, Fez (PDF)</a>
-                </li>
-                <li>
-                  <a href="assets/templates/ISRF-2027-Paper-Template.docx" download="ISRF-2027-Paper-Template.docx" data-i18n="sub.step2.btn">Download MS Word Template (.docx)</a>
-                </li>
-                <li>
-                  <a href="/submission-process" data-nav-target="submission-process" data-i18n="hero.ctaProcess">Submission Guidelines &amp; Topics</a>
-                </li>
-              </ul>
-            </div>
-
-            <div class="sidebar-box">
-              <h2 class="sidebar-heading" data-i18n="home.sidebar.hostTitle">Host Institution &amp; Chairs</h2>
-              <p class="sidebar-text" data-i18n="about.host.title">ENCG of Fez — Université Sidi Mohamed Ben Abdellah (USMBA)</p>
-              <p class="sidebar-subtext">LAREMEF Research Laboratory · Fez, Morocco</p>
-              <div class="sidebar-chairs">
-                <span class="sidebar-label" data-i18n="home.sidebar.chairsLabel">General Chairs</span>
-                <p class="sidebar-chair-name">Pr. Dr. Mehdi Bensouda</p>
-                <p class="sidebar-chair-name">Dr. Mouhcine Rhouiri</p>
+            <div class="oecd-side-card">
+              <div class="oecd-side-head">
+                <h2 class="oecd-side-title" data-i18n="home.sidebar.linksTitle">Submission &amp; Downloads</h2>
               </div>
-              <p class="sidebar-link-foot">
-                <a href="/committees" class="text-link" data-nav-target="committees" data-i18n="home.sidebar.committeesLink">View all committees &rarr;</a>
-              </p>
+              <div class="oecd-side-body">
+                <ul class="sidebar-links">
+                  <li>
+                    <a href="https://cmt3.research.microsoft.com/ISRF2027" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaSubmit">Submit Paper (Microsoft CMT)</a>
+                  </li>
+                  <li>
+                    <a href="assets/files/Call-for-Papers-ISRF-2027-Fez.pdf" target="_blank" rel="noopener noreferrer" data-i18n="sub.cfp.title">Call for Papers — 1st Edition, Fez (PDF)</a>
+                  </li>
+                  <li>
+                    <a href="assets/templates/ISRF-2027-Paper-Template.docx" download="ISRF-2027-Paper-Template.docx" data-i18n="sub.step2.btn">Download MS Word Template (.docx)</a>
+                  </li>
+                  <li>
+                    <a href="/submission-process" data-nav-target="submission-process" data-i18n="hero.ctaProcess">Submission Guidelines &amp; Topics</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="oecd-side-card">
+              <div class="oecd-side-head">
+                <h2 class="oecd-side-title" data-i18n="home.sidebar.hostTitle">Host Institution &amp; Chairs</h2>
+              </div>
+              <div class="oecd-side-body">
+                <p class="sidebar-text" data-i18n="about.host.title">ENCG of Fez — Université Sidi Mohamed Ben Abdellah (USMBA)</p>
+                <p class="sidebar-subtext">LAREMEF Research Laboratory • Fez, Morocco</p>
+                <div class="sidebar-chairs">
+                  <span class="sidebar-label" data-i18n="home.sidebar.chairsLabel">General Chairs</span>
+                  <p class="sidebar-chair-name">Pr. Dr. Mehdi Bensouda</p>
+                  <p class="sidebar-chair-name">Dr. Mouhcine Rhouiri</p>
+                </div>
+                <p class="sidebar-link-foot">
+                  <a href="/committees" class="oecd-inline-link" data-nav-target="committees" data-i18n="home.sidebar.committeesLink">View all committees →</a>
+                </p>
+              </div>
             </div>
           </aside>
         </div>
       </section>
 
       <!-- ABOUT -->
-      <section id="about" class="section" data-page-section="about">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title" data-i18n="about.title">About ISRF 2027</h2>
+      <section id="about" class="oecd-subpage" data-page-section="about">
+        <div class="oecd-page-banner">
+          <div class="oecd-container">
+            <nav class="oecd-crumb" aria-label="Breadcrumb">
+              <a href="/" data-nav-target="home">ISRF 2027</a>
+              <span class="crumb-sep" aria-hidden="true">›</span>
+              <span class="crumb-current" data-i18n="nav.about">About</span>
+            </nav>
+            <h2 class="oecd-page-banner-title" data-i18n="about.title">About ISRF 2027</h2>
+            <p class="oecd-page-banner-sub" data-i18n="about.subtitle">1st Edition · 2–3 April 2027 · ENCG of Fez, USMBA, Morocco</p>
           </div>
-
+        </div>
+        <div class="oecd-container page-body">
           <div class="prose-block">
             <p class="body-para" data-i18n="about.para1">The 1st International Conference on Innovation for a Sustainable and Resilient Future (ISRF 2027) is an academic conference held on 2–3 April 2027 at ENCG of Fez, Université Sidi Mohamed Ben Abdellah (USMBA), Morocco.</p>
             <p class="body-para" data-i18n="about.para2">The conference invites researchers, engineers, and practitioners to present original work on renewable energy, water management, and new technologies, including interdisciplinary studies from engineering, environmental sciences, and management.</p>
           </div>
 
-          <div class="host-card">
+          <div class="oecd-card host-card">
             <div class="host-info">
-              <p class="mini-label" data-i18n="about.host.badge">Host Institution</p>
+              <span class="oecd-tag" data-i18n="about.host.badge">Host Institution</span>
               <h3 class="host-title" data-i18n="about.host.title">ENCG of Fez — Université Sidi Mohamed Ben Abdellah (USMBA)</h3>
               <p class="host-text" data-i18n="about.host.text">Organized at the National School of Business and Management of Fez (ENCG Fez), part of Université Sidi Mohamed Ben Abdellah (USMBA), with the support of the LAREMEF Research Laboratory.</p>
             </div>
@@ -274,10 +333,10 @@
             </div>
           </div>
 
-          <div class="about-editions-box">
+          <div class="oecd-card about-editions-box">
             <div class="about-editions-header">
               <h3 class="about-editions-title" data-i18n="editions.title">Editions</h3>
-              <a href="/edition-2-istanbul" class="btn btn-outline-navy btn-sm" data-nav-target="edition-2-istanbul">
+              <a href="/edition-2-istanbul" class="btn btn-primary btn-sm" data-nav-target="edition-2-istanbul">
                 <span data-i18n="about.editions.cta">2nd Edition (Istanbul)</span>
               </a>
             </div>
@@ -294,19 +353,27 @@
       </section>
 
       <!-- SPEAKERS -->
-      <section id="speakers" class="section" data-page-section="speakers">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title" data-i18n="speakers.title">Keynote Speakers</h2>
+      <section id="speakers" class="oecd-subpage" data-page-section="speakers">
+        <div class="oecd-page-banner">
+          <div class="oecd-container">
+            <nav class="oecd-crumb" aria-label="Breadcrumb">
+              <a href="/" data-nav-target="home">ISRF 2027</a>
+              <span class="crumb-sep" aria-hidden="true">›</span>
+              <span class="crumb-current" data-i18n="nav.speakers">Speakers</span>
+            </nav>
+            <h2 class="oecd-page-banner-title" data-i18n="speakers.title">Keynote Speakers</h2>
+            <p class="oecd-page-banner-sub" data-i18n="speakers.subtitle">Plenary Lectures · 1st Edition (Fez, Morocco)</p>
           </div>
-
+        </div>
+        <div class="oecd-container page-body">
           <div class="speakers-grid">
-            <article class="speaker-card">
+            <article class="oecd-card speaker-card">
               <div class="speaker-top">
                 <div class="speaker-photo-wrap">
-                  <img src="assets/images/speaker-stefan-schaltegger.jpeg" alt="Prof. Stefan Schaltegger" class="speaker-photo" width="92" height="92" loading="lazy" draggable="false">
+                  <img src="assets/images/speaker-stefan-schaltegger.jpeg" alt="Prof. Stefan Schaltegger" class="speaker-photo" width="112" height="112" loading="lazy" draggable="false">
                 </div>
                 <div class="speaker-identity">
+                  <span class="oecd-tag" data-i18n="speakers.keynoteBadge">Keynote Speaker</span>
                   <h3 class="speaker-name">Prof. Stefan Schaltegger</h3>
                   <p class="speaker-affil" data-i18n="speakers.s1.affil">Leuphana University Lüneburg, Germany</p>
                 </div>
@@ -317,12 +384,13 @@
               </button>
             </article>
 
-            <article class="speaker-card">
+            <article class="oecd-card speaker-card">
               <div class="speaker-top">
                 <div class="speaker-photo-wrap">
-                  <img src="assets/images/speaker-andrea-trianni.png" alt="Pr. Dr. Andrea Trianni" class="speaker-photo" width="92" height="92" loading="lazy" draggable="false">
+                  <img src="assets/images/speaker-andrea-trianni.png" alt="Pr. Dr. Andrea Trianni" class="speaker-photo" width="112" height="112" loading="lazy" draggable="false">
                 </div>
                 <div class="speaker-identity">
+                  <span class="oecd-tag" data-i18n="speakers.keynoteBadge">Keynote Speaker</span>
                   <h3 class="speaker-name">Pr. Dr. Andrea Trianni</h3>
                   <p class="speaker-affil" data-i18n="speakers.s2.affil">University of Technology Sydney, Australia</p>
                 </div>
@@ -336,19 +404,30 @@
         </div>
       </section>
 
-      <!-- SUBMISSION PROCESS -->
-      <section id="submission-process" class="section" data-page-section="submission-process">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title" data-i18n="sub.title">Submission Process</h2>
-            <p class="section-lead" data-i18n="sub.proceedingsNote">Publication and indexing arrangements for the 1st edition proceedings are currently in progress and will be officially announced once confirmed.</p>
+      <!-- CALL FOR PAPERS (SUBMISSION PROCESS) -->
+      <section id="submission-process" class="oecd-subpage" data-page-section="submission-process">
+        <div class="oecd-page-banner">
+          <div class="oecd-container">
+            <nav class="oecd-crumb" aria-label="Breadcrumb">
+              <a href="/" data-nav-target="home">ISRF 2027</a>
+              <span class="crumb-sep" aria-hidden="true">›</span>
+              <span class="crumb-current" data-i18n="nav.submission">Call for Papers</span>
+            </nav>
+            <h2 class="oecd-page-banner-title" data-i18n="sub.title">Call for Papers</h2>
+            <p class="oecd-page-banner-sub" data-i18n="sub.subtitle">English Full-Length Papers · Double-Blind Peer Review</p>
+          </div>
+        </div>
+        <div class="oecd-container page-body">
+          <div class="oecd-notice-bar" role="note">
+            <p data-i18n="sub.proceedingsNote">Publication and indexing arrangements for the 1st edition proceedings are currently in progress and will be officially announced once confirmed.</p>
           </div>
 
           <div class="steps-grid">
-            <article class="step-card">
-              <h3 class="step-title" data-i18n="sub.step1.title">1. Create an Account</h3>
+            <article class="oecd-card step-card">
+              <span class="oecd-tag" data-i18n="sub.step1.tag">Step 1</span>
+              <h3 class="step-title" data-i18n="sub.step1.title">Create an Account</h3>
               <p class="step-text" data-i18n-html="sub.step1.text">Create an account in Microsoft CMT, and submit your paper to <strong>ISRF 2027</strong> by following this link: <a href="https://cmt3.research.microsoft.com/ISRF2027" target="_blank" rel="noopener noreferrer" class="inline-code-link" dir="ltr">https://cmt3.research.microsoft.com/ISRF2027</a></p>
-              <a href="https://cmt3.research.microsoft.com/ISRF2027" target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-sm step-cta">
+              <a href="https://cmt3.research.microsoft.com/ISRF2027" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm step-cta">
                 <span data-i18n="sub.step1.btn">Open Microsoft CMT</span>
                 <svg class="icon-xs icon-directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -357,31 +436,33 @@
               </a>
             </article>
 
-            <article class="step-card">
-              <h3 class="step-title" data-i18n="sub.step2.title">2. Conditions of Submission</h3>
+            <article class="oecd-card step-card">
+              <span class="oecd-tag" data-i18n="sub.step2.tag">Step 2</span>
+              <h3 class="step-title" data-i18n="sub.step2.title">Conditions of Submission</h3>
               <p class="step-text" data-i18n-html="sub.step2.text">Prepare your full-length article according to the official MS Word template (<a href="assets/templates/ISRF-2027-Paper-Template.docx" download="ISRF-2027-Paper-Template.docx" class="inline-code-link" dir="ltr">ISRF-2027-Paper-Template.docx</a>). All publications must be written in English, with a minimum of 5 pages per submitted article.</p>
               <a href="assets/templates/ISRF-2027-Paper-Template.docx" download="ISRF-2027-Paper-Template.docx" class="btn btn-outline-navy btn-sm step-cta">
                 <span data-i18n="sub.step2.btn">Download MS Word Template (.docx)</span>
               </a>
             </article>
 
-            <article class="step-card">
-              <h3 class="step-title" data-i18n="sub.step3.title">3. Plagiarism Screening and Peer Review</h3>
+            <article class="oecd-card step-card">
+              <span class="oecd-tag" data-i18n="sub.step3.tag">Step 3</span>
+              <h3 class="step-title" data-i18n="sub.step3.title">Plagiarism Screening &amp; Peer Review</h3>
               <p class="step-text" data-i18n="sub.step3.text">All full-length articles submitted will be checked in plagiarism platforms such as Turnitin/iThenticate to ensure originality. Submissions will first be scanned, then peer-reviewed (double-blind) to ensure that the paper has not been published elsewhere and meets academic standards. By submitting your work to our conference, you confirm that it is not under consideration by another journal.</p>
             </article>
           </div>
 
           <!-- Official Call for Papers Poster (1st Edition — Fez) -->
-          <div class="cfp-fez-card">
+          <div class="oecd-card cfp-fez-card">
             <a href="assets/files/Call-for-Papers-ISRF-2027-Fez.pdf" target="_blank" rel="noopener noreferrer" class="cfp-fez-thumb-link" aria-label="Open ISRF 2027 Fez Call for Papers PDF">
               <img src="assets/images/isrf-2027-fez-poster.png?v=5" alt="ISRF 2027 — 1st Edition (Fez) Call for Papers Poster" class="cfp-fez-thumb">
             </a>
             <div class="cfp-fez-body">
-              <p class="mini-label" data-i18n="sub.cfp.tag">Official Call for Papers · 1st Edition (Fez)</p>
+              <span class="oecd-tag oecd-tag-teal" data-i18n="sub.cfp.tag">Official Call for Papers · 1st Edition (Fez)</span>
               <h3 class="cfp-fez-title" data-i18n="sub.cfp.title">Call for Papers — 1st Edition, Fez (PDF)</h3>
               <p class="cfp-fez-desc" data-i18n="sub.cfp.desc">One-page clickable A4 poster summarizing important dates, core topics, keynote speakers, MS Word template, and direct Microsoft CMT submission links.</p>
               <div class="cfp-fez-actions">
-                <a href="assets/files/Call-for-Papers-ISRF-2027-Fez.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-sm">
+                <a href="assets/files/Call-for-Papers-ISRF-2027-Fez.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                   <span data-i18n="sub.cfp.openBtn">View Call for Papers (PDF)</span>
                 </a>
                 <a href="assets/files/Call-for-Papers-ISRF-2027-Fez.pdf" download="Call-for-Papers-ISRF-2027-Fez.pdf" class="btn btn-outline-navy btn-sm">
@@ -394,13 +475,14 @@
           <!-- Thematics (3 Exact Topics) -->
           <div class="thematics-block">
             <div class="subblock-header">
-              <h3 class="subblock-title" data-i18n="topics.title">Thematics</h3>
+              <h3 class="oecd-section-title" data-i18n="topics.title">Thematics</h3>
               <p class="subblock-lead" data-i18n="topics.lead">Submissions are invited across the following three core research topics:</p>
             </div>
 
             <div class="topics-grid">
-              <article class="topic-card">
+              <article class="oecd-card topic-card">
                 <div class="topic-header">
+                  <span class="oecd-tag" data-i18n="topics.tag1">Topic I</span>
                   <h4 class="topic-title" data-i18n="topics.t1.title">Topic I — Renewable Energy</h4>
                 </div>
                 <ul class="topic-list">
@@ -416,8 +498,9 @@
                 </ul>
               </article>
 
-              <article class="topic-card">
+              <article class="oecd-card topic-card">
                 <div class="topic-header">
+                  <span class="oecd-tag" data-i18n="topics.tag2">Topic II</span>
                   <h4 class="topic-title" data-i18n="topics.t2.title">Topic II — Water</h4>
                 </div>
                 <ul class="topic-list">
@@ -434,8 +517,9 @@
                 </ul>
               </article>
 
-              <article class="topic-card">
+              <article class="oecd-card topic-card">
                 <div class="topic-header">
+                  <span class="oecd-tag" data-i18n="topics.tag3">Topic III</span>
                   <h4 class="topic-title" data-i18n="topics.t3.title">Topic III — New Technologies</h4>
                 </div>
                 <ul class="topic-list">
@@ -450,7 +534,7 @@
               </article>
             </div>
 
-            <div class="important-remark" role="note">
+            <div class="oecd-notice-bar important-remark" role="note">
               <p class="remark-text" data-i18n-html="topics.remark"><strong>Important Remark:</strong> Submitted papers must address these themes and may draw on diverse disciplinary or interdisciplinary perspectives (e.g., engineering, environmental sciences, management, etc.).</p>
             </div>
           </div>
@@ -458,23 +542,30 @@
       </section>
 
       <!-- COMMITTEES (1ST EDITION — FEZ) -->
-      <section id="committees" class="section" data-page-section="committees">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title" data-i18n="committees.title">Committees</h2>
+      <section id="committees" class="oecd-subpage" data-page-section="committees">
+        <div class="oecd-page-banner">
+          <div class="oecd-container">
+            <nav class="oecd-crumb" aria-label="Breadcrumb">
+              <a href="/" data-nav-target="home">ISRF 2027</a>
+              <span class="crumb-sep" aria-hidden="true">›</span>
+              <span class="crumb-current" data-i18n="nav.committees">Committees</span>
+            </nav>
+            <h2 class="oecd-page-banner-title" data-i18n="committees.title">Committees</h2>
+            <p class="oecd-page-banner-sub" data-i18n="committees.subtitle">General Chairs, Institutional Patrons, Organizing Team &amp; International Scientific Committee</p>
           </div>
-
+        </div>
+        <div class="oecd-container page-body">
           <!-- Steering Committee / General Chairs (ONLY TWO PEOPLE, NO PHOTOS) -->
           <div class="committee-group" id="steering-committee">
             <h3 class="committee-heading" data-i18n="committees.steering.title">Steering Committee / General Chairs</h3>
             <div class="chairs-grid">
-              <article class="chair-card">
-                <p class="chair-role" data-i18n="committees.steering.role">General Chair</p>
+              <article class="oecd-card chair-card">
+                <span class="oecd-tag oecd-tag-teal" data-i18n="committees.steering.role">General Chair</span>
                 <h4 class="member-name">Pr. Dr. Mehdi Bensouda</h4>
                 <p class="member-affil">USMBA, Morocco</p>
               </article>
-              <article class="chair-card">
-                <p class="chair-role" data-i18n="committees.steering.role">General Chair</p>
+              <article class="oecd-card chair-card">
+                <span class="oecd-tag oecd-tag-teal" data-i18n="committees.steering.role">General Chair</span>
                 <h4 class="member-name">Dr. Mouhcine Rhouiri</h4>
                 <p class="member-affil">USMBA, Morocco</p>
               </article>
@@ -641,20 +732,27 @@
       </section>
 
       <!-- REGISTRATION (1ST EDITION — FEZ) -->
-      <section id="registration" class="section" data-page-section="registration">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title" data-i18n="reg.title">Registration</h2>
+      <section id="registration" class="oecd-subpage" data-page-section="registration">
+        <div class="oecd-page-banner">
+          <div class="oecd-container">
+            <nav class="oecd-crumb" aria-label="Breadcrumb">
+              <a href="/" data-nav-target="home">ISRF 2027</a>
+              <span class="crumb-sep" aria-hidden="true">›</span>
+              <span class="crumb-current" data-i18n="nav.registration">Registration</span>
+            </nav>
+            <h2 class="oecd-page-banner-title" data-i18n="reg.title">Registration</h2>
+            <p class="oecd-page-banner-sub" data-i18n="reg.subtitle">Author &amp; Participant Registration Policy · Deadline: March 15, 2027</p>
           </div>
-
+        </div>
+        <div class="oecd-container page-body">
           <div class="registration-layout">
-            <div class="info-panel">
+            <div class="oecd-card info-panel">
               <h3 class="panel-title" data-i18n="reg.ruleTitle">General Registration Policy</h3>
               <p class="panel-text" data-i18n="reg.ruleText">At least one author per accepted paper must complete registration for the paper to be included in the conference proceedings and presented at the conference.</p>
             </div>
 
-            <div class="info-panel info-panel-accent">
-              <p class="mini-label" data-i18n="reg.deadlineTag">Deadline: March 15, 2027</p>
+            <div class="oecd-card info-panel info-panel-light">
+              <span class="oecd-tag oecd-tag-teal" data-i18n="reg.deadlineTag">Deadline: March 15, 2027</span>
               <h3 class="panel-title" data-i18n="reg.announce">Registration details and fees will be announced soon.</h3>
               <p class="panel-text" data-i18n="reg.announceSub">Accepted authors will receive full registration instructions and payment modalities following the acceptance notification.</p>
             </div>
@@ -663,21 +761,28 @@
       </section>
 
       <!-- LOCATION / VENUE -->
-      <section id="location" class="section" data-page-section="location">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title" data-i18n="loc.title">Location</h2>
+      <section id="location" class="oecd-subpage" data-page-section="location">
+        <div class="oecd-page-banner">
+          <div class="oecd-container">
+            <nav class="oecd-crumb" aria-label="Breadcrumb">
+              <a href="/" data-nav-target="home">ISRF 2027</a>
+              <span class="crumb-sep" aria-hidden="true">›</span>
+              <span class="crumb-current" data-i18n="nav.location">Venue</span>
+            </nav>
+            <h2 class="oecd-page-banner-title" data-i18n="loc.title">Venue</h2>
+            <p class="oecd-page-banner-sub" data-i18n="loc.subtitle">ENCG of Fez · Université Sidi Mohamed Ben Abdellah (USMBA), Fez, Morocco</p>
           </div>
-
+        </div>
+        <div class="oecd-container page-body">
           <div class="location-top-grid">
-            <div class="venue-panel">
-              <p class="mini-label" data-i18n="loc.venueBadge">Conference Venue</p>
+            <div class="oecd-card venue-panel">
+              <span class="oecd-tag" data-i18n="loc.venueBadge">Conference Venue</span>
               <h3 class="venue-name" data-i18n="loc.venueName">ENCG of Fez</h3>
               <p class="venue-address" data-i18n="loc.address">Immouzer Road, P.O. Box A81, 30000 Fez, Morocco</p>
               <p class="venue-sub" data-i18n="loc.university">Université Sidi Mohamed Ben Abdellah (USMBA)</p>
               <p class="venue-proximity" data-i18n="loc.proximity">~10–15 min from Fez–Saïss Airport (FEZ) · ~10–15 min from Fez Train Station</p>
               <div class="venue-actions">
-                <a href="https://www.google.com/maps/search/?api=1&query=ENCG+Fes+Route+Immouzer+Fez+Morocco" target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-sm">
+                <a href="https://www.google.com/maps/search/?api=1&query=ENCG+Fes+Route+Immouzer+Fez+Morocco" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                   <span data-i18n="loc.mapsBtn">Open in Google Maps</span>
                 </a>
               </div>
@@ -733,21 +838,21 @@
 
           <div class="accommodation-block" aria-labelledby="accommodation-heading">
             <div class="accommodation-header">
-              <h3 class="subblock-title" id="accommodation-heading" data-i18n="loc.accom.title">Accommodation in Fez</h3>
+              <h3 class="oecd-section-title" id="accommodation-heading" data-i18n="loc.accom.title">Accommodation in Fez</h3>
               <p class="subblock-lead" data-i18n="loc.accom.lead">Participants are free to book any establishment of their choice across two main areas:</p>
             </div>
             <div class="accommodation-grid">
-              <article class="accommodation-card">
+              <article class="oecd-card accommodation-card">
                 <div class="accommodation-card-top">
                   <h4 class="accommodation-card-title" data-i18n="loc.accom.modern.title">Modern Hotels · Ville Nouvelle</h4>
-                  <span class="accommodation-distance" data-i18n="loc.accom.modern.dist">~10–15 min by taxi</span>
+                  <span class="oecd-tag oecd-tag-teal" data-i18n="loc.accom.modern.dist">~10–15 min by taxi</span>
                 </div>
                 <p class="accommodation-card-text" data-i18n="loc.accom.modern.text">A wide range of modern hotels (budget, mid-range, and business categories) are located in Fez's Ville Nouvelle, close to Fez Train Station (ONCF) and Avenue Hassan II — ideal for convenient daily access to ENCG Fez.</p>
               </article>
-              <article class="accommodation-card">
+              <article class="oecd-card accommodation-card">
                 <div class="accommodation-card-top">
                   <h4 class="accommodation-card-title" data-i18n="loc.accom.medina.title">Traditional Riads · Historic Medina</h4>
-                  <span class="accommodation-distance" data-i18n="loc.accom.medina.dist">~15–25 min by taxi</span>
+                  <span class="oecd-tag oecd-tag-teal" data-i18n="loc.accom.medina.dist">~15–25 min by taxi</span>
                 </div>
                 <p class="accommodation-card-text" data-i18n="loc.accom.medina.text">For an authentic cultural stay, participants may choose a traditional Moroccan riad inside the UNESCO-listed Old Medina of Fez (Fez el-Bali). Please note that the Medina is pedestrian-only; taxis drop off and pick up at the main gates (such as Bab Bou Jeloud or R'cif).</p>
               </article>
@@ -759,10 +864,19 @@
       <!-- Partners section temporarily hidden until journal launch -->
 
       <!-- CMT STATEMENT (STATIC RAW HTML — NO JS, NO BOLD, NO ITALIC) -->
-      <section id="cmt-statement" class="section cmt-section" data-page-section="cmt-statement">
-        <div class="container">
-          <div class="cmt-box">
-            <h2 class="cmt-heading" data-i18n="cmt.title">CMT Statement</h2>
+      <section id="cmt-statement" class="oecd-subpage cmt-section" data-page-section="cmt-statement">
+        <div class="oecd-page-banner">
+          <div class="oecd-container">
+            <nav class="oecd-crumb" aria-label="Breadcrumb">
+              <a href="/" data-nav-target="home">ISRF 2027</a>
+              <span class="crumb-sep" aria-hidden="true">›</span>
+              <span class="crumb-current" data-i18n="nav.cmt">CMT Statement</span>
+            </nav>
+            <h2 class="oecd-page-banner-title" data-i18n="cmt.title">CMT Statement</h2>
+          </div>
+        </div>
+        <div class="oecd-container page-body">
+          <div class="oecd-card cmt-box">
             <p class="cmt-verbatim">The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.</p>
           </div>
         </div>
@@ -773,29 +887,22 @@
     <!-- MAIN VIEW 2: 2ND EDITION (ISTANBUL) — INTERNATIONAL WORKSHOP       -->
     <!-- ================================================================== -->
     <div id="edition-2-istanbul" class="edition-2-view">
-      <!-- Breadcrumb Bar -->
-      <div class="subpage-bar">
-        <div class="container subpage-bar-inner">
-          <a href="/" class="back-link" data-nav-target="home">
-            <svg class="icon-xs icon-directional-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <line x1="19" y1="12" x2="5" y2="12"></line>
-              <polyline points="12 19 5 12 12 5"></polyline>
-            </svg>
-            <span data-i18n="ed2.back">Back to 1st Edition (Fez, Morocco)</span>
-          </a>
-          <span class="subpage-edition-label" data-i18n="ed2.tag">ISRF 2027 · Istanbul (Hybrid)</span>
-        </div>
-      </div>
-
-      <!-- WORKSHOP HERO -->
-      <section class="workshop-hero" id="workshop-hero">
+      <!-- OECD-STYLE WORKSHOP "SHOUT" HERO -->
+      <section class="oecd-shout-hero workshop-hero" id="workshop-hero">
         <div class="hero-bg-media" style="background-image: url('assets/images/istanbul-bg-1.jpg');" aria-hidden="true"></div>
-        <div class="hero-bg-overlay workshop-bg-overlay" aria-hidden="true"></div>
+        <div class="hero-bg-tint" aria-hidden="true"></div>
+        <div class="hero-bg-mask workshop-bg-mask" aria-hidden="true"></div>
 
-        <div class="container workshop-hero-grid">
+        <div class="oecd-container workshop-hero-grid">
           <div class="workshop-hero-content">
-            <h1 class="workshop-title" data-i18n="ed2.s1.title">ISRF 2027 — 2nd Edition</h1>
-            <p class="workshop-subtitle" data-i18n="ed2.s1.subtitle">2nd International Workshop on Innovation for a Sustainable and Resilient Future</p>
+            <nav class="oecd-crumb" aria-label="Breadcrumb">
+              <a href="/" data-nav-target="home">ISRF 2027</a>
+              <span class="crumb-sep" aria-hidden="true">›</span>
+              <span class="crumb-current" data-i18n="ed2.crumb">2nd Edition · Istanbul</span>
+            </nav>
+
+            <h1 class="oecd-hero-title workshop-title" data-i18n="ed2.s1.title">ISRF 2027 — 2nd Edition</h1>
+            <p class="oecd-hero-subtitle workshop-subtitle" data-i18n="ed2.s1.subtitle">2nd International Workshop on Innovation for a Sustainable and Resilient Future</p>
 
             <div class="conjunction-card">
               <p class="conjunction-label" data-i18n="ed2.s1.conjLabel">Held in conjunction with</p>
@@ -805,11 +912,11 @@
               </a>
             </div>
 
-            <p class="hero-meta-line workshop-meta-line">
+            <p class="oecd-hero-meta">
               <span data-i18n="ed2.s1.metaDate">July 27–29, 2027</span>
-              <span class="meta-sep" aria-hidden="true">|</span>
+              <span class="meta-dot" aria-hidden="true">•</span>
               <span data-i18n="ed2.s1.metaCity">Istanbul, Türkiye</span>
-              <span class="meta-sep" aria-hidden="true">|</span>
+              <span class="meta-dot" aria-hidden="true">•</span>
               <span data-i18n="ed2.s1.metaMode">Mode: Hybrid</span>
             </p>
 
@@ -822,6 +929,9 @@
                   <line x1="7" y1="17" x2="17" y2="7"></line>
                   <polyline points="7 7 17 7 17 17"></polyline>
                 </svg>
+              </a>
+              <a href="/" class="btn btn-subtle-inverse btn-lg" data-nav-target="home">
+                <span data-i18n="ed2.back">Back to 1st Edition (Fez, Morocco)</span>
               </a>
             </div>
           </div>
@@ -836,7 +946,7 @@
                 <a href="https://docs.google.com/forms/d/e/1FAIpQLSfIIkZ0zu_ieVsP2b2lY74XYX_3mgLygn624Fx8ixlFC-fSbQ/viewform" target="_blank" rel="noopener noreferrer" class="poster-submit-hotspot" aria-label="Submit paper for ISRF 2027 2nd Edition (Google Form)" title="Submit Here — Open Submission Form"></a>
               </div>
             </div>
-            <a href="assets/files/Call-for-Papers-ISRF-2027-Istanbul.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm poster-open-btn">
+            <a href="assets/files/Call-for-Papers-ISRF-2027-Istanbul.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-subtle-inverse btn-sm poster-open-btn">
               <span data-i18n="ed2.posterBtn">View Call for Papers Poster</span>
             </a>
           </div>
@@ -844,13 +954,14 @@
       </section>
 
       <!-- TOPICS OF INTEREST -->
-      <section class="section">
-        <div class="container">
-          <h2 class="workshop-section-heading" data-i18n="ed2.topics.title">Topics of Interest</h2>
+      <section class="oecd-section">
+        <div class="oecd-container">
+          <h2 class="oecd-section-title" data-i18n="ed2.topics.title">Topics of Interest</h2>
 
           <div class="topics-grid tracks-grid-2x2">
-            <article class="topic-card">
+            <article class="oecd-card topic-card">
               <div class="topic-header">
+                <span class="oecd-tag">Track 1</span>
                 <h3 class="topic-title" data-i18n="ed2.tracks.t1.title">Track 1: Digital, Green &amp; Smart Infrastructure Innovation</h3>
               </div>
               <ul class="topic-list">
@@ -860,8 +971,9 @@
               </ul>
             </article>
 
-            <article class="topic-card">
+            <article class="oecd-card topic-card">
               <div class="topic-header">
+                <span class="oecd-tag">Track 2</span>
                 <h3 class="topic-title" data-i18n="ed2.tracks.t2.title">Track 2: Sustainable Business, Supply Chains &amp; Organizational Resilience</h3>
               </div>
               <ul class="topic-list">
@@ -871,8 +983,9 @@
               </ul>
             </article>
 
-            <article class="topic-card">
+            <article class="oecd-card topic-card">
               <div class="topic-header">
+                <span class="oecd-tag">Track 3</span>
                 <h3 class="topic-title" data-i18n="ed2.tracks.t3.title">Track 3: Governance, Policy &amp; Climate Ethics</h3>
               </div>
               <ul class="topic-list">
@@ -882,8 +995,9 @@
               </ul>
             </article>
 
-            <article class="topic-card">
+            <article class="oecd-card topic-card">
               <div class="topic-header">
+                <span class="oecd-tag">Track 4</span>
                 <h3 class="topic-title" data-i18n="ed2.tracks.t4.title">Track 4: Green Finance, Auditing &amp; Climate Risk</h3>
               </div>
               <ul class="topic-list">
@@ -897,10 +1011,10 @@
       </section>
 
       <!-- SUBMISSION GUIDELINES -->
-      <section class="section section-subtle" id="ed2-submission">
-        <div class="container">
-          <h2 class="workshop-section-heading" data-i18n="ed2.guide.title">Submission Guidelines</h2>
-          <div class="info-panel">
+      <section class="oecd-section oecd-section-light" id="ed2-submission">
+        <div class="oecd-container">
+          <h2 class="oecd-section-title" data-i18n="ed2.guide.title">Submission Guidelines</h2>
+          <div class="oecd-card info-panel">
             <ul class="styled-bullet-list">
               <li data-i18n="ed2.guide.g1">Original, unpublished work written in English.</li>
               <li data-i18n-html="ed2.guide.g2">Full papers: <strong>maximum 6 pages</strong> including references, figures, and tables, formatted using the official <strong>Elsevier <em>Procedia Computer Science</em></strong> template (MS Word / LaTeX).</li>
@@ -908,7 +1022,7 @@
             </ul>
             <p class="panel-text" data-i18n-html="ed2.guide.note">Only full papers in English will be accepted. Submitted papers must be formatted according to the guidelines of <em>Procedia Computer Science</em> (Elsevier — MS Word / LaTeX) and must not exceed 6 pages in length in accordance with <strong>SEIT 2027</strong> guidelines. Accepted authors will be notified with all necessary camera-ready submission instructions.</p>
             <div class="info-card-actions">
-              <a href="assets/templates/ISRF-2027-Istanbul-Procedia-Template.docx" download="ISRF-2027-Istanbul-Procedia-Template.docx" class="btn btn-navy btn-sm">
+              <a href="assets/templates/ISRF-2027-Istanbul-Procedia-Template.docx" download="ISRF-2027-Istanbul-Procedia-Template.docx" class="btn btn-primary btn-sm">
                 <span data-i18n="ed2.guide.downloadBtn">Download MS Word Template (Procedia)</span>
               </a>
               <span class="info-card-file-meta" data-i18n="ed2.guide.downloadMeta">Official Elsevier Procedia Computer Science format (.docx) — pre-configured for ISRF 2027 (Istanbul).</span>
@@ -918,9 +1032,9 @@
       </section>
 
       <!-- PUBLICATION FEES -->
-      <section class="section" id="ed2-fees">
-        <div class="container">
-          <h2 class="workshop-section-heading" data-i18n="ed2.fees.title">Publication Fees</h2>
+      <section class="oecd-section" id="ed2-fees">
+        <div class="oecd-container">
+          <h2 class="oecd-section-title" data-i18n="ed2.fees.title">Publication Fees</h2>
           <div class="table-wrap">
             <table class="fees-table">
               <thead>
@@ -941,10 +1055,10 @@
       </section>
 
       <!-- WORKSHOP CHAIRS & CONTACT -->
-      <section class="section section-subtle" id="ed2-chairs">
-        <div class="container">
-          <h2 class="workshop-section-heading" data-i18n="ed2.chairs.title">Workshop Chairs &amp; Contact</h2>
-          <div class="contact-kv-card">
+      <section class="oecd-section oecd-section-light" id="ed2-chairs">
+        <div class="oecd-container">
+          <h2 class="oecd-section-title" data-i18n="ed2.chairs.title">Workshop Chairs &amp; Contact</h2>
+          <div class="oecd-card contact-kv-card">
             <div class="contact-kv-row">
               <span class="contact-kv-label" data-i18n="ed2.chairs.lblChairs">Workshop Chairs:</span>
               <span class="contact-kv-val">Pr. Dr. Mehdi Bensouda &amp; Dr. Mouhcine Rhouiri — USMBA, Morocco</span>
@@ -974,9 +1088,9 @@
       </section>
 
       <!-- TECHNICAL PROGRAM COMMITTEE -->
-      <section class="section" id="ed2-tpc">
-        <div class="container">
-          <h2 class="workshop-section-heading" data-i18n="ed2.tpc.title">Technical Program Committee</h2>
+      <section class="oecd-section" id="ed2-tpc">
+        <div class="oecd-container">
+          <h2 class="oecd-section-title" data-i18n="ed2.tpc.title">Technical Program Committee</h2>
           <div class="tpc-members-grid">
             <div class="tpc-member">Abdeljelil H'Meidatt</div>
             <div class="tpc-member">Abdessamad Ouchen</div>
@@ -1001,7 +1115,7 @@
           </div>
 
           <div class="workshop-bottom-cta">
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfIIkZ0zu_ieVsP2b2lY74XYX_3mgLygn624Fx8ixlFC-fSbQ/viewform" target="_blank" rel="noopener noreferrer" class="btn btn-navy btn-lg">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfIIkZ0zu_ieVsP2b2lY74XYX_3mgLygn624Fx8ixlFC-fSbQ/viewform" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
               <span data-i18n="ed2.s1.cta">Submit Here</span>
               <svg class="icon-xs icon-directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <line x1="7" y1="17" x2="17" y2="7"></line>
@@ -1014,14 +1128,13 @@
     </div>
   </main>
 
-  <!-- FOOTER (ONLY TWO CONTACTS) -->
-  <footer class="site-footer">
-    <div class="container">
+  <!-- OECD-STYLE LIGHT #F0F4F8 FOOTER -->
+  <footer class="oecd-footer">
+    <div class="oecd-container">
       <div class="footer-grid">
         <div class="footer-brand-col">
-          <div class="footer-lockup">
+          <div class="footer-logos">
             <img src="assets/images/isrf-logo.svg?v=2" alt="ISRF — Innovation for a Sustainable and Resilient Future" class="footer-isrf-logo">
-            <span class="footer-lockup-divider" aria-hidden="true"></span>
             <img src="assets/images/logo-encg-fes.png?v=2" alt="Université Sidi Mohamed Ben Abdellah — ENCG Fès" class="footer-inst-logo">
           </div>
           <p class="footer-desc" data-i18n="footer.desc">1st International Conference on Innovation for a Sustainable and Resilient Future — ENCG of Fez, USMBA, Morocco.</p>
@@ -1057,8 +1170,9 @@
         </div>
       </div>
 
-      <div class="footer-bottom">
+      <div class="footer-closure">
         <p>© 2027 ISRF. All Rights Reserved.</p>
+        <p class="footer-closure-meta">ENCG of Fez • USMBA • Morocco</p>
       </div>
     </div>
   </footer>
@@ -1117,6 +1231,6 @@
     <span data-i18n="a11y.topShort">Top</span>
   </button>
 
-  <script src="main.js?v=17"></script>
+  <script src="main.js?v=20"></script>
 </body>
 </html>

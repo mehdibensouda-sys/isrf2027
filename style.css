@@ -655,12 +655,28 @@ html[dir="rtl"] .hero-bg-mask {
   background: linear-gradient(to left, #0f1f42 39%, rgba(15, 31, 66, 0.48) 54%, rgba(15, 31, 66, 0.1) 100%);
 }
 
+#workshop-hero .hero-bg-media {
+  left: 39%;
+  right: 0;
+  background-position: 18% 36%;
+}
+
+html[dir="rtl"] #workshop-hero .hero-bg-media {
+  left: 0;
+  right: 39%;
+  background-position: 82% 36%;
+}
+
+#workshop-hero .hero-bg-tint {
+  background: rgba(21, 109, 249, 0.18);
+}
+
 .workshop-bg-mask {
-  background: linear-gradient(to right, #0f1f42 52%, rgba(15, 31, 66, 0.42) 100%);
+  background: linear-gradient(to right, #0f1f42 40%, rgba(15, 31, 66, 0.58) 53%, rgba(15, 31, 66, 0.18) 100%);
 }
 
 html[dir="rtl"] .workshop-bg-mask {
-  background: linear-gradient(to left, #0f1f42 52%, rgba(15, 31, 66, 0.42) 100%);
+  background: linear-gradient(to left, #0f1f42 40%, rgba(15, 31, 66, 0.58) 53%, rgba(15, 31, 66, 0.18) 100%);
 }
 
 .hero-inner {
@@ -2028,6 +2044,7 @@ html[dir="rtl"] .speaker-modal-header {
 }
 
 .conjunction-card {
+  max-width: 560px;
   border: 1px solid rgba(255, 255, 255, 0.22);
   border-inline-start: 3px solid var(--oecd-primary);
   background: rgba(15, 31, 66, 0.62);
@@ -2638,6 +2655,13 @@ html.sr-ready .sr-reveal[data-sr-delay="2"] {
     left: 0;
     right: 0;
     background-position: 54% 52%;
+  }
+
+  #workshop-hero .hero-bg-media,
+  html[dir="rtl"] #workshop-hero .hero-bg-media {
+    left: 0;
+    right: 0;
+    background-position: 30% 35%;
   }
 
   .hero-bg-mask,

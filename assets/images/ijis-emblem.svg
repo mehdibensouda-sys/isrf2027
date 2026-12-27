@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="IJIS">
+  <rect x="2" y="2" width="60" height="60" rx="2" fill="#1B5E4A"/>
+  <rect x="7" y="7" width="50" height="50" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="32" y="37" text-anchor="middle" font-family="'Source Serif 4', Georgia, 'Times New Roman', serif" font-size="19" font-weight="600" letter-spacing="1.8" fill="#FAFBF9">IJIS</text>
+  <line x1="18" y1="44" x2="46" y2="44" stroke="#E6F2EC" stroke-opacity="0.7" stroke-width="1"/>
+</svg>

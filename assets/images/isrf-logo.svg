@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398 104" role="img" aria-labelledby="isrf-logo-title">
+  <title id="isrf-logo-title">ISRF — Innovation for a Sustainable and Resilient Future</title>
+  <defs>
+    <clipPath id="right-half-clip">
+      <rect x="52" y="4" width="52" height="94"/>
+    </clipPath>
+    <linearGradient id="leaf-outer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E6B4F"/>
+      <stop offset="100%" stop-color="#065F46"/>
+    </linearGradient>
+    <linearGradient id="leaf-inner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ============ LEFT HALF: SCULPTED BI-COLOR LEAF ============ -->
+  <g>
+    <!-- Outer darker forest emerald crescent -->
+    <path d="M51 9 C24 14, 9 34, 11 58 C13 77, 29 90, 49 91 C31 82, 25 60, 29 38 C32 23, 41 14, 51 9 Z" fill="url(#leaf-outer)"/>
+    <!-- Mid curved dark emerald shading accent -->
+    <path d="M35 28 C21 43, 19 67, 36 86 C26 70, 27 47, 35 28 Z" fill="#064E3B" opacity="0.55"/>
+    <!-- Inner luminous emerald leaf blade -->
+    <path d="M51 9 C34 21, 24 41, 27 65 C30 79, 39 87, 50 90 C44 69, 44 43, 51 9 Z" fill="url(#leaf-inner)"/>
+    <!-- Graceful white central leaf vein sweeping from bottom stem to top tip -->
+    <path d="M47 90 C36 74, 33 50, 41 28 C44 19, 47 13, 51 9 C45 19, 41 32, 39 48 C37 64, 41 79, 49 90 Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- ============ RIGHT HALF: CLEAN WHITE WIREFRAME GLOBE ============ -->
+  <g clip-path="url(#right-half-clip)">
+    <!-- White globe background fill -->
+    <circle cx="52" cy="50" r="40" fill="#FFFFFF"/>
+    <!-- Vibrant sky-blue meridians & parallels (matching uploaded logo) -->
+    <g fill="none" stroke="#4A9FD8" stroke-width="3.2" stroke-linecap="round">
+      <!-- Inner curved longitude meridian -->
+      <path d="M54 11 C71 21, 79 35, 79 50 C79 65, 71 79, 54 89"/>
+      <!-- Upper curved latitude -->
+      <path d="M52 24 C67 29, 79 27, 89 22"/>
+      <!-- Equator -->
+      <path d="M52 49 C67 48, 80 48, 92 49"/>
+      <!-- Lower curved latitude -->
+      <path d="M52 74 C67 70, 79 71, 88 76"/>
+    </g>
+    <!-- Bold deep-navy outer rim semicircle -->
+    <circle cx="52" cy="50" r="40" fill="none" stroke="#172554" stroke-width="3.8"/>
+    <!-- Bold deep-navy central vertical spine -->
+    <line x1="52" y1="8.5" x2="52" y2="91.5" stroke="#172554" stroke-width="3.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- ============ LOWER-CENTER: COLORFUL FASSI ZELLIJ MEDALLION ============ -->
+  <g id="fassi-zellij-medallion">
+    <circle cx="52.0" cy="67.0" r="24.2" fill="#FFFFFF"/>
+    <polygon points="57.90,44.98 60.27,49.67 56.14,51.55 53.51,47.86" fill="#38BDF8" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="68.12,50.88 67.82,56.13 63.31,55.69 62.87,51.18" fill="#06B6D4" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="74.02,61.10 71.14,65.49 67.45,62.86 69.33,58.73" fill="#D97706" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="74.02,72.90 69.33,75.27 67.45,71.14 71.14,68.51" fill="#38BDF8" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="68.12,83.12 62.87,82.82 63.31,78.31 67.82,77.87" fill="#06B6D4" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="57.90,89.02 53.51,86.14 56.14,82.45 60.27,84.33" fill="#D97706" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="46.10,89.02 43.73,84.33 47.86,82.45 50.49,86.14" fill="#38BDF8" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="35.88,83.12 36.18,77.87 40.69,78.31 41.13,82.82" fill="#06B6D4" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="29.98,72.90 32.86,68.51 36.55,71.14 34.67,75.27" fill="#D97706" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="29.98,61.10 34.67,58.73 36.55,62.86 32.86,65.49" fill="#38BDF8" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="35.88,50.88 41.13,51.18 40.69,55.69 36.18,56.13" fill="#06B6D4" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="46.10,44.98 50.49,47.86 47.86,51.55 43.73,49.67" fill="#D97706" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="52.00,48.40 54.48,52.92 52.00,57.40 49.52,52.92" fill="#10B981" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="61.30,50.89 61.19,56.05 56.80,58.69 56.89,53.56" fill="#D9532F" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="68.11,57.70 65.44,62.11 60.31,62.20 62.95,57.81" fill="#06B6D4" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="70.60,67.00 66.08,69.48 61.60,67.00 66.08,64.52" fill="#065F46" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="68.11,76.30 62.95,76.19 60.31,71.80 65.44,71.89" fill="#D97706" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="61.30,83.11 56.89,80.44 56.80,75.31 61.19,77.95" fill="#10B981" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="52.00,85.60 49.52,81.08 52.00,76.60 54.48,81.08" fill="#D9532F" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="42.70,83.11 42.81,77.95 47.20,75.31 47.11,80.44" fill="#38BDF8" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="35.89,76.30 38.56,71.89 43.69,71.80 41.05,76.19" fill="#065F46" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="33.40,67.00 37.92,64.52 42.40,67.00 37.92,69.48" fill="#F59E0B" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="35.89,57.70 41.05,57.81 43.69,62.20 38.56,62.11" fill="#06B6D4" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="42.70,50.89 47.11,53.56 47.20,58.69 42.81,56.05" fill="#D9532F" stroke="#FFFFFF" stroke-width="0.95" stroke-linejoin="round"/>
+    <polygon points="52.00,42.40 52.82,44.01 54.55,43.45 53.99,45.18 55.60,46.00 53.99,46.82 54.55,48.55 52.82,47.99 52.00,49.60 51.18,47.99 49.45,48.55 50.01,46.82 48.40,46.00 50.01,45.18 49.45,43.45 51.18,44.01" fill="#172554" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="52.00" cy="46.00" r="0.8" fill="#FFFFFF"/>
+    <polygon points="64.30,45.70 64.21,47.50 65.98,47.88 64.63,49.09 65.62,50.61 63.81,50.52 63.43,52.29 62.22,50.95 60.70,51.93 60.79,50.12 59.02,49.75 60.37,48.53 59.38,47.01 61.19,47.11 61.57,45.34 62.78,46.68" fill="#D9532F" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="62.50" cy="48.81" r="0.8" fill="#FFFFFF"/>
+    <polygon points="73.30,54.70 72.32,56.22 73.66,57.43 71.89,57.81 71.99,59.62 70.47,58.63 69.25,59.98 68.88,58.21 67.07,58.30 68.05,56.78 66.71,55.57 68.48,55.19 68.39,53.38 69.91,54.37 71.12,53.02 71.50,54.79" fill="#172554" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="70.19" cy="56.50" r="0.8" fill="#FFFFFF"/>
+    <polygon points="76.60,67.00 74.99,67.82 75.55,69.55 73.82,68.99 73.00,70.60 72.18,68.99 70.45,69.55 71.01,67.82 69.40,67.00 71.01,66.18 70.45,64.45 72.18,65.01 73.00,63.40 73.82,65.01 75.55,64.45 74.99,66.18" fill="#D97706" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="73.00" cy="67.00" r="0.8" fill="#FFFFFF"/>
+    <polygon points="73.30,79.30 71.50,79.21 71.12,80.98 69.91,79.63 68.39,80.62 68.48,78.81 66.71,78.43 68.05,77.22 67.07,75.70 68.88,75.79 69.25,74.02 70.47,75.37 71.99,74.38 71.89,76.19 73.66,76.57 72.32,77.78" fill="#172554" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="70.19" cy="77.50" r="0.8" fill="#FFFFFF"/>
+    <polygon points="64.30,88.30 62.78,87.32 61.57,88.66 61.19,86.89 59.38,86.99 60.37,85.47 59.02,84.25 60.79,83.88 60.70,82.07 62.22,83.05 63.43,81.71 63.81,83.48 65.62,83.39 64.63,84.91 65.98,86.12 64.21,86.50" fill="#D9532F" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="62.50" cy="85.19" r="0.8" fill="#FFFFFF"/>
+    <polygon points="52.00,91.60 51.18,89.99 49.45,90.55 50.01,88.82 48.40,88.00 50.01,87.18 49.45,85.45 51.18,86.01 52.00,84.40 52.82,86.01 54.55,85.45 53.99,87.18 55.60,88.00 53.99,88.82 54.55,90.55 52.82,89.99" fill="#172554" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="52.00" cy="88.00" r="0.8" fill="#FFFFFF"/>
+    <polygon points="39.70,88.30 39.79,86.50 38.02,86.12 39.37,84.91 38.38,83.39 40.19,83.48 40.57,81.71 41.78,83.05 43.30,82.07 43.21,83.88 44.98,84.25 43.63,85.47 44.62,86.99 42.81,86.89 42.43,88.66 41.22,87.32" fill="#D97706" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="41.50" cy="85.19" r="0.8" fill="#FFFFFF"/>
+    <polygon points="30.70,79.30 31.68,77.78 30.34,76.57 32.11,76.19 32.01,74.38 33.53,75.37 34.75,74.02 35.12,75.79 36.93,75.70 35.95,77.22 37.29,78.43 35.52,78.81 35.61,80.62 34.09,79.63 32.88,80.98 32.50,79.21" fill="#172554" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="33.81" cy="77.50" r="0.8" fill="#FFFFFF"/>
+    <polygon points="27.40,67.00 29.01,66.18 28.45,64.45 30.18,65.01 31.00,63.40 31.82,65.01 33.55,64.45 32.99,66.18 34.60,67.00 32.99,67.82 33.55,69.55 31.82,68.99 31.00,70.60 30.18,68.99 28.45,69.55 29.01,67.82" fill="#D9532F" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="31.00" cy="67.00" r="0.8" fill="#FFFFFF"/>
+    <polygon points="30.70,54.70 32.50,54.79 32.88,53.02 34.09,54.37 35.61,53.38 35.52,55.19 37.29,55.57 35.95,56.78 36.93,58.30 35.12,58.21 34.75,59.98 33.53,58.63 32.01,59.62 32.11,57.81 30.34,57.43 31.68,56.22" fill="#172554" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="33.81" cy="56.50" r="0.8" fill="#FFFFFF"/>
+    <polygon points="39.70,45.70 41.22,46.68 42.43,45.34 42.81,47.11 44.62,47.01 43.63,48.53 44.98,49.75 43.21,50.12 43.30,51.93 41.78,50.95 40.57,52.29 40.19,50.52 38.38,50.61 39.37,49.09 38.02,47.88 39.79,47.50" fill="#D97706" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="41.50" cy="48.81" r="0.8" fill="#FFFFFF"/>
+    <polygon points="55.52,53.86 55.75,58.38 53.66,60.82 53.06,57.66" fill="#F59E0B" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="61.62,57.38 59.56,61.41 56.53,62.47 57.59,59.44" fill="#10B981" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="65.14,63.48 61.34,65.94 58.18,65.34 60.62,63.25" fill="#D9532F" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="65.14,70.52 60.62,70.75 58.18,68.66 61.34,68.06" fill="#38BDF8" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="61.62,76.62 57.59,74.56 56.53,71.53 59.56,72.59" fill="#F59E0B" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="55.52,80.14 53.06,76.34 53.66,73.18 55.75,75.62" fill="#10B981" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="48.48,80.14 48.25,75.62 50.34,73.18 50.94,76.34" fill="#D9532F" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="42.38,76.62 44.44,72.59 47.47,71.53 46.41,74.56" fill="#38BDF8" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="38.86,70.52 42.66,68.06 45.82,68.66 43.38,70.75" fill="#F59E0B" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="38.86,63.48 43.38,63.25 45.82,65.34 42.66,65.94" fill="#10B981" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="42.38,57.38 46.41,59.44 47.47,62.47 44.44,61.41" fill="#D9532F" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="48.48,53.86 50.94,57.66 50.34,60.82 48.25,58.38" fill="#38BDF8" stroke="#FFFFFF" stroke-width="0.85" stroke-linejoin="round"/>
+    <polygon points="52.00,59.40 53.22,62.46 55.80,60.42 55.32,63.68 58.58,63.20 56.54,65.78 59.60,67.00 56.54,68.22 58.58,70.80 55.32,70.32 55.80,73.58 53.22,71.54 52.00,74.60 50.78,71.54 48.20,73.58 48.68,70.32 45.42,70.80 47.46,68.22 44.40,67.00 47.46,65.78 45.42,63.20 48.68,63.68 48.20,60.42 50.78,62.46" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.05" stroke-linejoin="round"/>
+    <polygon points="53.09,62.94 53.25,64.83 54.97,64.03 54.17,65.75 56.06,65.91 54.50,67.00 56.06,68.09 54.17,68.25 54.97,69.97 53.25,69.17 53.09,71.06 52.00,69.50 50.91,71.06 50.75,69.17 49.03,69.97 49.83,68.25 47.94,68.09 49.50,67.00 47.94,65.91 49.83,65.75 49.03,64.03 50.75,64.83 50.91,62.94 52.00,64.50" fill="#F59E0B" stroke="#FFFFFF" stroke-width="0.65" stroke-linejoin="round"/>
+    <circle cx="52.0" cy="67.0" r="1.45" fill="#172554"/>
+  </g>
+
+  <!-- ============ RIGHT SIDE: SERIF WORDMARK & SUBTITLE (NO DATE) ============ -->
+  <text x="110" y="54" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="52" font-weight="700" letter-spacing="3" fill="#172554">ISRF</text>
+  <text x="111" y="74" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" letter-spacing="0.6" fill="#065F46">INNOVATION FOR A SUSTAINABLE</text>
+  <text x="111" y="90" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.2" font-weight="700" letter-spacing="0.6" fill="#065F46">AND RESILIENT FUTURE</text>
+</svg>

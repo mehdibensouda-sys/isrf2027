@@ -14,6 +14,8 @@
       "a11y.topShort": "Top",
       "topbar.datePlace": "2–3 April 2027 · Fez, Morocco",
       "topbar.datePlaceEd2": "July 27–29, 2027 · Istanbul, Türkiye",
+      "utility.ed1": "ENCG of Fez · Université Sidi Mohamed Ben Abdellah (USMBA)",
+      "utility.ed2": "In conjunction with SEIT 2027 · July 27–29, 2027 · Istanbul, Türkiye (Hybrid)",
 
       "nav.home": "Home",
       "nav.about": "About",
@@ -281,6 +283,8 @@
       "a11y.topShort": "أعلى",
       "topbar.datePlace": "2–3 أبريل 2027 · فاس، المغرب",
       "topbar.datePlaceEd2": "27–29 يوليو 2027 · إسطنبول، تركيا",
+      "utility.ed1": "المدرسة الوطنية للتجارة والتسيير بفاس · جامعة سيدي محمد بن عبد الله",
+      "utility.ed2": "بالتعاون مع SEIT 2027 · 27–29 يوليوز 2027 · إسطنبول، تركيا (حضوري وعن بُعد)",
 
       "nav.home": "الرئيسية",
       "nav.about": "حول المؤتمر",
@@ -548,6 +552,8 @@
       "a11y.topShort": "Haut",
       "topbar.datePlace": "2–3 avril 2027 · Fès, Maroc",
       "topbar.datePlaceEd2": "27–29 juillet 2027 · Istanbul, Turquie",
+      "utility.ed1": "ENCG Fès · Université Sidi Mohamed Ben Abdellah (USMBA)",
+      "utility.ed2": "En conjonction avec SEIT 2027 · 27–29 juillet 2027 · Istanbul, Turquie (Hybride)",
 
       "nav.home": "Accueil",
       "nav.about": "À propos",
@@ -822,7 +828,8 @@
     "cmt-statement"
   ];
 
-  const topBar = document.getElementById("top-bar");
+  const siteHeader = document.getElementById("site-header");
+  const utilityInstText = document.getElementById("utility-inst-text");
   const headerDateText = document.getElementById("header-date-text");
   const ed1View = document.getElementById("edition-1-view");
   const ed2View = document.getElementById("edition-2-istanbul");
@@ -830,6 +837,10 @@
   const menuToggle = document.getElementById("menu-toggle");
   const navLinks = Array.from(document.querySelectorAll(".nav-link"));
   const langButtons = Array.from(document.querySelectorAll(".lang-btn"));
+  const langDropdown = document.getElementById("lang-dropdown");
+  const langTrigger = document.getElementById("lang-trigger");
+  const langMenu = document.getElementById("lang-menu");
+  const langCurrentCode = document.getElementById("lang-current-code");
   const backToTopBtn = document.getElementById("back-to-top");
 
   let currentView = "edition-1";
@@ -861,7 +872,14 @@
       const isMatch = btn.getAttribute("data-lang") === safeLang;
       btn.classList.toggle("is-active", isMatch);
       btn.setAttribute("aria-pressed", String(isMatch));
+      if (btn.classList.contains("lang-menu-item")) {
+        btn.setAttribute("aria-checked", String(isMatch));
+      }
     });
+
+    if (langCurrentCode) {
+      langCurrentCode.textContent = safeLang.toUpperCase();
+    }
 
     if (backToTopBtn && dict["a11y.backToTop"]) {
       backToTopBtn.setAttribute("aria-label", dict["a11y.backToTop"]);
@@ -894,11 +912,59 @@
     menuToggle.setAttribute("aria-expanded", "false");
   }
 
+  let prevScrollY = window.scrollY || 0;
+  let scrollAnchorY = prevScrollY;
+  let lastScrollDir = 0;
+  let scrollTicking = false;
+  let revealObserver = null;
+
+  function closeLangMenu() {
+    if (!langMenu || !langTrigger) return;
+    langMenu.hidden = true;
+    langTrigger.setAttribute("aria-expanded", "false");
+  }
+
+  function triggerPageEnter(el) {
+    if (!el || prefersReducedMotion) return;
+    el.classList.remove("page-enter");
+    void el.offsetWidth;
+    el.classList.add("page-enter");
+  }
+
+  function resetHeaderOnNavigate() {
+    closeLangMenu();
+    if (siteHeader) {
+      siteHeader.classList.remove("utility-hidden", "is-scrolled");
+    }
+    document.querySelectorAll(".hero-bg-media").forEach((el) => {
+      el.style.transform = "";
+    });
+    prevScrollY = 0;
+    scrollAnchorY = 0;
+    lastScrollDir = 0;
+  }
+
+  function refreshRevealTargets() {
+    if (!revealObserver) return;
+    document.querySelectorAll(".sr-reveal:not(.is-revealed)").forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.height > 0 && rect.top < window.innerHeight * 0.82) {
+        el.classList.add("is-revealed");
+        revealObserver.unobserve(el);
+      } else {
+        revealObserver.observe(el);
+      }
+    });
+  }
+
   function toggleMenu() {
     if (!primaryNav || !menuToggle) return;
     const willOpen = !primaryNav.classList.contains("is-open");
     primaryNav.classList.toggle("is-open", willOpen);
     menuToggle.setAttribute("aria-expanded", String(willOpen));
+    if (willOpen && siteHeader) {
+      siteHeader.classList.remove("utility-hidden");
+    }
   }
 
   /* ---------------- Multi-Page Routing ---------------- */
@@ -980,13 +1046,21 @@
   }
 
   function updateHeaderDatePill(isEd2) {
-    if (!headerDateText) return;
-    const key = isEd2 ? "topbar.datePlaceEd2" : "topbar.datePlace";
-    headerDateText.setAttribute("data-i18n", key);
     const activeLang = document.documentElement.lang || "en";
     const dict = TRANSLATIONS[activeLang] || TRANSLATIONS.en;
-    if (Object.prototype.hasOwnProperty.call(dict, key)) {
-      headerDateText.textContent = dict[key];
+    if (headerDateText) {
+      const key = isEd2 ? "topbar.datePlaceEd2" : "topbar.datePlace";
+      headerDateText.setAttribute("data-i18n", key);
+      if (Object.prototype.hasOwnProperty.call(dict, key)) {
+        headerDateText.textContent = dict[key];
+      }
+    }
+    if (utilityInstText) {
+      const uKey = isEd2 ? "utility.ed2" : "utility.ed1";
+      utilityInstText.setAttribute("data-i18n", uKey);
+      if (Object.prototype.hasOwnProperty.call(dict, uKey)) {
+        utilityInstText.textContent = dict[uKey];
+      }
     }
   }
 
@@ -994,7 +1068,6 @@
     closeOpenSpeakerModal();
     currentView = "edition-2";
     currentPage = EDITION_2_ID;
-    if (topBar) topBar.classList.add("view-hidden");
     updateHeaderDatePill(true);
     ed1View.classList.add("view-hidden");
     ed2View.classList.remove("view-hidden");
@@ -1003,8 +1076,11 @@
     if (pushUrl) {
       pushRouteIfChanged(EDITION_2_ID);
     }
+    resetHeaderOnNavigate();
     window.scrollTo({ top: 0, behavior: "auto" });
     syncTopButtonState();
+    triggerPageEnter(ed2View);
+    refreshRevealTargets();
   }
 
   function showEdition1(targetSection, pushUrl) {
@@ -1012,20 +1088,25 @@
     const validTarget = EDITION_1_SECTIONS.includes(targetSection) ? targetSection : "home";
     currentView = "edition-1";
     currentPage = validTarget;
-    if (topBar) topBar.classList.remove("view-hidden");
     updateHeaderDatePill(false);
     ed2View.classList.add("view-hidden");
     ed1View.classList.remove("view-hidden");
+    let activeSectionEl = null;
     ed1Sections.forEach((sec) => {
-      sec.classList.toggle("page-hidden", sec.getAttribute("data-page-section") !== validTarget);
+      const isActive = sec.getAttribute("data-page-section") === validTarget;
+      sec.classList.toggle("page-hidden", !isActive);
+      if (isActive && !activeSectionEl) activeSectionEl = sec;
     });
     setActiveNav(validTarget);
     updateDocumentTitle();
     if (pushUrl) {
       pushRouteIfChanged(validTarget);
     }
+    resetHeaderOnNavigate();
     window.scrollTo({ top: 0, behavior: "auto" });
     syncTopButtonState();
+    triggerPageEnter(activeSectionEl);
+    refreshRevealTargets();
   }
 
   function handleRoute() {
@@ -1052,19 +1133,42 @@
     });
   });
 
+  const prefersReducedMotion =
+    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
   langButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
       const lang = btn.getAttribute("data-lang");
       setLanguage(lang);
+      if (btn.classList.contains("lang-menu-item")) {
+        closeLangMenu();
+      }
     });
   });
+
+  if (langTrigger && langMenu) {
+    langTrigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const willOpen = langMenu.hidden;
+      langMenu.hidden = !willOpen;
+      langTrigger.setAttribute("aria-expanded", String(willOpen));
+    });
+    document.addEventListener("click", (e) => {
+      if (langDropdown && !langDropdown.contains(e.target)) {
+        closeLangMenu();
+      }
+    });
+  }
 
   if (menuToggle) {
     menuToggle.addEventListener("click", toggleMenu);
   }
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeMenu();
+    if (e.key === "Escape") {
+      closeMenu();
+      closeLangMenu();
+    }
   });
 
   window.addEventListener("popstate", handleRoute);
@@ -1083,6 +1187,127 @@
 
   setLanguage(savedLang);
   handleRoute();
+
+  /* ---------------- Trackpad-Safe Fluid Header Scroll & Gentle Hero Parallax ---------------- */
+  if (siteHeader) {
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (scrollTicking) return;
+        scrollTicking = true;
+        window.requestAnimationFrame(() => {
+          const currentY = Math.max(0, window.scrollY || 0);
+          siteHeader.classList.toggle("is-scrolled", currentY > 12);
+
+          const delta = currentY - prevScrollY;
+          const menuOpen = primaryNav && primaryNav.classList.contains("is-open");
+          const langOpen = langMenu && !langMenu.hidden;
+
+          if (currentY <= 36 || menuOpen || langOpen) {
+            siteHeader.classList.remove("utility-hidden");
+            scrollAnchorY = currentY;
+            lastScrollDir = 0;
+          } else if (delta > 0) {
+            if (lastScrollDir <= 0) {
+              scrollAnchorY = prevScrollY;
+              lastScrollDir = 1;
+            }
+            if (currentY - scrollAnchorY >= 16 && currentY > 52) {
+              siteHeader.classList.add("utility-hidden");
+              closeLangMenu();
+              scrollAnchorY = currentY;
+            }
+          } else if (delta < 0) {
+            if (lastScrollDir >= 0) {
+              scrollAnchorY = prevScrollY;
+              lastScrollDir = -1;
+            }
+            if (scrollAnchorY - currentY >= 12) {
+              siteHeader.classList.remove("utility-hidden");
+              scrollAnchorY = currentY;
+            }
+          }
+
+          prevScrollY = currentY;
+
+          if (!prefersReducedMotion && currentY < 700) {
+            const parallaxSelector =
+              currentView === "edition-2"
+                ? "#edition-2-istanbul .hero-bg-media"
+                : "#home .hero-bg-media";
+            const heroBg = document.querySelector(parallaxSelector);
+            if (heroBg) {
+              heroBg.style.transform =
+                "translate3d(0, " + (currentY * 0.16).toFixed(1) + "px, 0)";
+            }
+          }
+
+          scrollTicking = false;
+        });
+      },
+      { passive: true }
+    );
+  }
+
+  /* ---------------- Stanford Woods Smooth Scroll-Reveal Controller ---------------- */
+  if (!prefersReducedMotion && "IntersectionObserver" in window) {
+    document.documentElement.classList.add("sr-ready");
+
+    const revealSelectors = [
+      ".portal-block",
+      ".oecd-side-card",
+      ".host-card",
+      ".about-editions-box",
+      ".speaker-card",
+      ".step-card",
+      ".cfp-fez-card",
+      ".topic-card",
+      ".committee-group",
+      ".info-panel",
+      ".location-top-grid",
+      ".access-section",
+      ".accommodation-card",
+      ".cmt-box",
+      ".table-wrap",
+      ".contact-kv-card"
+    ];
+
+    document.querySelectorAll(revealSelectors.join(", ")).forEach((el) => {
+      el.classList.add("sr-reveal");
+    });
+
+    const staggerGrids = [
+      ".steps-grid",
+      ".topics-grid",
+      ".speakers-grid",
+      ".oecd-featured-grid",
+      ".accommodation-grid"
+    ];
+    staggerGrids.forEach((gridSel) => {
+      document.querySelectorAll(gridSel).forEach((grid) => {
+        Array.from(grid.children).forEach((child, idx) => {
+          const delay = idx % 3;
+          if (delay > 0 && child.classList.contains("sr-reveal")) {
+            child.setAttribute("data-sr-delay", String(delay));
+          }
+        });
+      });
+    });
+
+    revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-revealed");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.06, rootMargin: "0px 0px -45px 0px" }
+    );
+
+    refreshRevealTargets();
+  }
 
   /* ---------------- Reusable Hero Background Photo Carousel ---------------- */
   function initHeroCarousel(sectionId, activeViewName) {

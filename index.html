@@ -17,51 +17,61 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Display:wght@300;400;700;900&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=24">
+  <link rel="stylesheet" href="style.css?v=27">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to main content</a>
 
-  <!-- Top Institutional Strip (USMBA / ENCG Fez) -->
-  <div class="top-bar" id="top-bar">
-    <div class="container top-bar-inner">
-      <div class="institutional-strip">
-        <img src="assets/images/logo-encg-fes.png?v=2" alt="Université Sidi Mohamed Ben Abdellah — ENCG Fès" class="inst-logo">
+  <!-- Stanford Woods Two-Tier Fixed Fluid Header (OECD Navy Utility Bar + Pure White Nav Bar) -->
+  <header class="site-header" id="site-header">
+    <!-- Tier 1: OECD Navy Institutional Utility Bar (glides away on scroll down, returns immediately on scroll up) -->
+    <div class="header-utility-bar" id="header-utility-bar">
+      <div class="oecd-container utility-inner">
+        <a href="/about" class="utility-inst-link" id="utility-inst-text" data-nav-target="about" data-i18n="utility.ed1">ENCG of Fez · Université Sidi Mohamed Ben Abdellah (USMBA)</a>
+        <div class="utility-controls">
+          <a href="/edition-2-istanbul" class="nav-link utility-ed2-btn" data-nav-target="edition-2-istanbul" data-i18n="nav.edition2">2nd Edition (Istanbul)</a>
+          <div class="lang-dropdown" id="lang-dropdown">
+            <button type="button" class="lang-trigger" id="lang-trigger" aria-haspopup="menu" aria-expanded="false" aria-controls="lang-menu" aria-label="Change language">
+              <svg class="lang-globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+              <span class="lang-current-code" id="lang-current-code">EN</span>
+              <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="lang-menu" id="lang-menu" role="menu" hidden>
+              <button type="button" class="lang-menu-item lang-btn is-active" role="menuitemradio" data-lang="en" aria-pressed="true" aria-checked="true">English</button>
+              <button type="button" class="lang-menu-item lang-btn" role="menuitemradio" data-lang="fr" aria-pressed="false" aria-checked="false">Français</button>
+              <button type="button" class="lang-menu-item lang-btn" role="menuitemradio" data-lang="ar" aria-pressed="false" aria-checked="false">العربية</button>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
 
-  <!-- OECD-Style Deep Navy Sticky Header -->
-  <header class="site-header" id="site-header">
-    <div class="oecd-container header-inner">
-      <a href="/" class="brand-link" data-nav-target="home" aria-label="ISRF Home">
-        <span class="brand-pill">
+    <!-- Tier 2: Stanford Woods Pure-White Primary Navigation Bar (stays pinned at y=0, 6px royal-blue dot active/hover indicator) -->
+    <div class="header-main-bar">
+      <div class="oecd-container header-inner">
+        <a href="/" class="brand-link" data-nav-target="home" aria-label="ISRF 2027 Home">
           <img src="assets/images/isrf-logo.svg?v=2" alt="ISRF — Innovation for a Sustainable and Resilient Future" class="brand-logo">
-        </span>
-      </a>
+          <span class="brand-title">ISRF 2027</span>
+        </a>
 
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <ul class="nav-list">
-          <li><a href="/" class="nav-link is-active" data-nav-target="home" data-i18n="nav.home">Home</a></li>
-          <li><a href="/about" class="nav-link" data-nav-target="about" data-i18n="nav.about">About</a></li>
-          <li><a href="/speakers" class="nav-link" data-nav-target="speakers" data-i18n="nav.speakers">Speakers</a></li>
-          <li><a href="/submission-process" class="nav-link" data-nav-target="submission-process" data-i18n="nav.submission">Call for Papers</a></li>
-          <li><a href="/committees" class="nav-link" data-nav-target="committees" data-i18n="nav.committees">Committees</a></li>
-          <li><a href="/registration" class="nav-link" data-nav-target="registration" data-i18n="nav.registration">Registration</a></li>
-          <li><a href="/location" class="nav-link" data-nav-target="location" data-i18n="nav.location">Venue</a></li>
-          <li><a href="/cmt-statement" class="nav-link" data-nav-target="cmt-statement" data-i18n="nav.cmt">CMT Statement</a></li>
-          <li class="nav-mobile-ed2"><a href="/edition-2-istanbul" class="nav-link nav-link-ed2-mobile" data-nav-target="edition-2-istanbul" data-i18n="nav.edition2">2nd Edition (Istanbul)</a></li>
-        </ul>
-      </nav>
-
-      <div class="nav-controls">
-        <a href="/edition-2-istanbul" class="nav-link nav-ed2-btn" data-nav-target="edition-2-istanbul" data-i18n="nav.edition2">2nd Edition (Istanbul)</a>
-
-        <div class="lang-switcher" role="group" aria-label="Language selector">
-          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
-          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
-        </div>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="/" class="nav-link is-active" data-nav-target="home" data-i18n="nav.home">Home</a></li>
+            <li><a href="/about" class="nav-link" data-nav-target="about" data-i18n="nav.about">About</a></li>
+            <li><a href="/speakers" class="nav-link" data-nav-target="speakers" data-i18n="nav.speakers">Speakers</a></li>
+            <li><a href="/submission-process" class="nav-link" data-nav-target="submission-process" data-i18n="nav.submission">Call for Papers</a></li>
+            <li><a href="/committees" class="nav-link" data-nav-target="committees" data-i18n="nav.committees">Committees</a></li>
+            <li><a href="/registration" class="nav-link" data-nav-target="registration" data-i18n="nav.registration">Registration</a></li>
+            <li><a href="/location" class="nav-link" data-nav-target="location" data-i18n="nav.location">Venue</a></li>
+            <li class="nav-mobile-ed2"><a href="/edition-2-istanbul" class="nav-link nav-link-ed2-mobile" data-nav-target="edition-2-istanbul" data-i18n="nav.edition2">2nd Edition (Istanbul)</a></li>
+          </ul>
+        </nav>
 
         <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
           <span class="menu-bar"></span>
@@ -137,7 +147,7 @@
           <div class="portal-main">
             <div class="portal-block">
               <h2 class="oecd-section-title" data-i18n="home.overview.title">About the Conference</h2>
-              <p class="body-para" data-i18n="home.overview.p1">The 1st International Conference on Innovation for a Sustainable and Resilient Future (ISRF 2027) will be held on 2–3 April 2027 at ENCG of Fez, Université Sidi Mohamed Ben Abdellah (USMBA), Morocco.</p>
+              <p class="body-para home-lead-statement" data-i18n="home.overview.p1">The 1st International Conference on Innovation for a Sustainable and Resilient Future (ISRF 2027) will be held on 2–3 April 2027 at ENCG of Fez, Université Sidi Mohamed Ben Abdellah (USMBA), Morocco.</p>
               <p class="body-para" data-i18n="home.overview.p2">The conference accepts original full-length research papers in English (minimum 5 pages) subject to plagiarism screening and double-blind peer review across three thematic tracks:</p>
 
               <div class="oecd-topic-cards">
@@ -535,6 +545,14 @@
 
             <div class="oecd-notice-bar important-remark" role="note">
               <p class="remark-text" data-i18n-html="topics.remark"><strong>Important Remark:</strong> Submitted papers must address these themes and may draw on diverse disciplinary or interdisciplinary perspectives (e.g., engineering, environmental sciences, management, etc.).</p>
+            </div>
+          </div>
+
+          <!-- Microsoft CMT Acknowledgment (STATIC RAW HTML — NO JS, NO BOLD, NO ITALIC) -->
+          <div class="cmt-inline-block">
+            <h3 class="oecd-section-title" data-i18n="cmt.title">CMT Statement</h3>
+            <div class="oecd-card cmt-box">
+              <p class="cmt-verbatim">The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.</p>
             </div>
           </div>
         </div>
@@ -1147,6 +1165,7 @@
             <li><a href="/speakers" data-nav-target="speakers" data-i18n="nav.speakers">Speakers</a></li>
             <li><a href="/submission-process" data-nav-target="submission-process" data-i18n="nav.submission">Call for Papers</a></li>
             <li><a href="/committees" data-nav-target="committees" data-i18n="nav.committees">Committees</a></li>
+            <li><a href="/cmt-statement" data-nav-target="cmt-statement" data-i18n="nav.cmt">CMT Statement</a></li>
             <li><a href="/edition-2-istanbul" data-nav-target="edition-2-istanbul" data-i18n="nav.edition2">2nd Edition (Istanbul)</a></li>
           </ul>
         </div>
@@ -1230,6 +1249,6 @@
     <span data-i18n="a11y.topShort">Top</span>
   </button>
 
-  <script src="main.js?v=20"></script>
+  <script src="main.js?v=22"></script>
 </body>
 </html>

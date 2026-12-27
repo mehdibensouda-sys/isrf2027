@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=19">
+  <link rel="stylesheet" href="style.css?v=20">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to main content</a>
@@ -65,11 +65,10 @@
           <li><a href="/" class="nav-link is-active" data-nav-target="home" data-i18n="nav.home">Home</a></li>
           <li><a href="/about" class="nav-link" data-nav-target="about" data-i18n="nav.about">About</a></li>
           <li><a href="/speakers" class="nav-link" data-nav-target="speakers" data-i18n="nav.speakers">Speakers</a></li>
-          <li><a href="/submission-process" class="nav-link" data-nav-target="submission-process" data-i18n="nav.submission">Submission Process</a></li>
+          <li><a href="/submission-process" class="nav-link" data-nav-target="submission-process" data-i18n="nav.submission">Call for Papers</a></li>
           <li><a href="/committees" class="nav-link" data-nav-target="committees" data-i18n="nav.committees">Committees</a></li>
           <li><a href="/registration" class="nav-link" data-nav-target="registration" data-i18n="nav.registration">Registration</a></li>
-          <li><a href="/location" class="nav-link" data-nav-target="location" data-i18n="nav.location">Location</a></li>
-          <li><a href="/awards" class="nav-link" data-nav-target="awards" data-i18n="nav.awards">Awards</a></li>
+          <li><a href="/location" class="nav-link" data-nav-target="location" data-i18n="nav.location">Venue</a></li>
           <li><a href="/cmt-statement" class="nav-link" data-nav-target="cmt-statement" data-i18n="nav.cmt">CMT Statement</a></li>
           <li><a href="/edition-2-istanbul" class="nav-link nav-link-highlight" data-nav-target="edition-2-istanbul" data-i18n="nav.edition2">2nd Edition (Istanbul)</a></li>
         </ul>
@@ -85,11 +84,7 @@
 
       <!-- HOME: COMPACT INSTITUTIONAL BANNER -->
       <section id="home" class="hero-section" data-page-section="home">
-        <div class="hero-bg-slider" aria-hidden="true">
-          <div class="hero-bg-slide is-active" data-slide="0" style="background-image: url('assets/images/fez-bg-1.jpg');"></div>
-          <div class="hero-bg-slide" data-slide="1" style="background-image: url('assets/images/fez-bg-2.jpg');"></div>
-          <div class="hero-bg-slide" data-slide="2" style="background-image: url('assets/images/fez-bg-3.jpg?v=2');"></div>
-        </div>
+        <div class="hero-bg-media" style="background-image: url('assets/images/fez-bg-1.jpg');" aria-hidden="true"></div>
         <div class="hero-bg-overlay" aria-hidden="true"></div>
 
         <div class="container hero-inner">
@@ -115,25 +110,6 @@
             </div>
           </div>
         </div>
-
-        <div class="hero-slider-controls" role="group" aria-label="Fez background photos">
-          <button type="button" class="hero-inline-arrow" data-hero-step="-1" aria-label="Previous Fez photo">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="15 18 9 12 15 6"></polyline>
-            </svg>
-          </button>
-          <div class="hero-slider-dots">
-            <button type="button" class="hero-dot is-active" data-slide-to="0" aria-label="Fez photo 1" aria-current="true"></button>
-            <button type="button" class="hero-dot" data-slide-to="1" aria-label="Fez photo 2"></button>
-            <button type="button" class="hero-dot" data-slide-to="2" aria-label="Fez photo 3"></button>
-          </div>
-          <span class="hero-slide-counter" id="hero-slide-counter" dir="ltr">1 / 3</span>
-          <button type="button" class="hero-inline-arrow" data-hero-step="1" aria-label="Next Fez photo">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="9 18 15 12 9 6"></polyline>
-            </svg>
-          </button>
-        </div>
       </section>
 
       <!-- HOME: CLASSIC 2-COLUMN ACADEMIC CONFERENCE PORTAL -->
@@ -146,9 +122,9 @@
               <p class="body-para" data-i18n="home.overview.p1">The 1st International Conference on Innovation for a Sustainable and Resilient Future (ISRF 2027) will be held on 2–3 April 2027 at ENCG of Fez, Université Sidi Mohamed Ben Abdellah (USMBA), Morocco.</p>
               <p class="body-para" data-i18n="home.overview.p2">The conference accepts original full-length research papers in English (minimum 5 pages) subject to plagiarism screening and double-blind peer review across three thematic tracks:</p>
               <ul class="portal-topics-list">
-                <li data-i18n="topics.t1.title">TOPIC I: RENEWABLE ENERGY</li>
-                <li data-i18n="topics.t2.title">TOPIC II: WATER</li>
-                <li data-i18n="topics.t3.title">TOPIC III: NEW TECHNOLOGIES</li>
+                <li data-i18n="topics.t1.title">Topic I — Renewable Energy</li>
+                <li data-i18n="topics.t2.title">Topic II — Water</li>
+                <li data-i18n="topics.t3.title">Topic III — New Technologies</li>
               </ul>
               <p class="portal-link-row">
                 <a href="/submission-process" class="text-link" data-nav-target="submission-process" data-i18n="home.overview.topicsLink">Full list of subtopics and submission instructions &rarr;</a>
@@ -159,12 +135,18 @@
               <h2 class="portal-heading" data-i18n="home.speakers.title">Keynote Speakers</h2>
               <ul class="portal-list">
                 <li class="portal-list-row">
-                  <span class="portal-item-name">Prof. Stefan Schaltegger</span>
-                  <span class="portal-item-meta" data-i18n="speakers.s1.affil">Leuphana University Lüneburg, Germany</span>
+                  <img src="assets/images/speaker-stefan-schaltegger.jpeg" alt="Prof. Stefan Schaltegger" class="portal-speaker-thumb" width="52" height="52" loading="lazy" draggable="false">
+                  <div class="portal-speaker-info">
+                    <span class="portal-item-name">Prof. Stefan Schaltegger</span>
+                    <span class="portal-item-meta" data-i18n="speakers.s1.affil">Leuphana University Lüneburg, Germany</span>
+                  </div>
                 </li>
                 <li class="portal-list-row">
-                  <span class="portal-item-name">Pr. Dr. Andrea Trianni</span>
-                  <span class="portal-item-meta" data-i18n="speakers.s2.affil">University of Technology Sydney, Australia</span>
+                  <img src="assets/images/speaker-andrea-trianni.png" alt="Pr. Dr. Andrea Trianni" class="portal-speaker-thumb" width="52" height="52" loading="lazy" draggable="false">
+                  <div class="portal-speaker-info">
+                    <span class="portal-item-name">Pr. Dr. Andrea Trianni</span>
+                    <span class="portal-item-meta" data-i18n="speakers.s2.affil">University of Technology Sydney, Australia</span>
+                  </div>
                 </li>
               </ul>
               <p class="portal-link-row">
@@ -418,7 +400,7 @@
             <div class="topics-grid">
               <article class="topic-card">
                 <div class="topic-header">
-                  <h4 class="topic-title" data-i18n="topics.t1.title">TOPIC I: RENEWABLE ENERGY</h4>
+                  <h4 class="topic-title" data-i18n="topics.t1.title">Topic I — Renewable Energy</h4>
                 </div>
                 <ul class="topic-list">
                   <li data-i18n="topics.t1.i1">Solar energy</li>
@@ -435,7 +417,7 @@
 
               <article class="topic-card">
                 <div class="topic-header">
-                  <h4 class="topic-title" data-i18n="topics.t2.title">TOPIC II: WATER</h4>
+                  <h4 class="topic-title" data-i18n="topics.t2.title">Topic II — Water</h4>
                 </div>
                 <ul class="topic-list">
                   <li data-i18n="topics.t2.i1">Desalination</li>
@@ -453,7 +435,7 @@
 
               <article class="topic-card">
                 <div class="topic-header">
-                  <h4 class="topic-title" data-i18n="topics.t3.title">TOPIC III: NEW TECHNOLOGIES</h4>
+                  <h4 class="topic-title" data-i18n="topics.t3.title">Topic III — New Technologies</h4>
                 </div>
                 <ul class="topic-list">
                   <li data-i18n="topics.t3.i1">Artificial intelligence</li>
@@ -603,6 +585,10 @@
               <div class="member-card">
                 <h4 class="member-name">Yaşar Gökalp</h4>
                 <p class="member-affil">Istanbul Medipol Univ., Türkiye</p>
+              </div>
+              <div class="member-card">
+                <h4 class="member-name">Abderrahman Hassi</h4>
+                <p class="member-affil">Al Akhawayn Univ., Morocco</p>
               </div>
               <div class="member-card">
                 <h4 class="member-name">Abdeljelil H'Meidatt</h4>
@@ -769,27 +755,6 @@
         </div>
       </section>
 
-      <!-- AWARDS -->
-      <section id="awards" class="section" data-page-section="awards">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title" data-i18n="awards.title">Awards</h2>
-          </div>
-
-          <div class="awards-grid">
-            <article class="info-panel">
-              <h3 class="panel-title" data-i18n="awards.a1.title">Best Oral Presentation Award</h3>
-              <p class="panel-text" data-i18n="awards.a1.text">Presented to the best oral presentation delivered during the conference technical sessions.</p>
-            </article>
-
-            <article class="info-panel">
-              <h3 class="panel-title" data-i18n="awards.a3.title">Best Innovation Paper Award</h3>
-              <p class="panel-text" data-i18n="awards.a3.text">Presented to an original full-length paper selected by the committee for its contribution to sustainability and resilience.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
       <!-- Partners section temporarily hidden until journal launch -->
 
       <!-- CMT STATEMENT (STATIC RAW HTML — NO JS, NO BOLD, NO ITALIC) -->
@@ -823,11 +788,7 @@
 
       <!-- WORKSHOP HERO -->
       <section class="workshop-hero" id="workshop-hero">
-        <div class="hero-bg-slider" aria-hidden="true">
-          <div class="hero-bg-slide is-active" data-slide="0" style="background-image: url('assets/images/istanbul-bg-1.jpg');"></div>
-          <div class="hero-bg-slide" data-slide="1" style="background-image: url('assets/images/istanbul-bg-2.jpg');"></div>
-          <div class="hero-bg-slide" data-slide="2" style="background-image: url('assets/images/istanbul-bg-3.jpg');"></div>
-        </div>
+        <div class="hero-bg-media" style="background-image: url('assets/images/istanbul-bg-1.jpg');" aria-hidden="true"></div>
         <div class="hero-bg-overlay workshop-bg-overlay" aria-hidden="true"></div>
 
         <div class="container workshop-hero-grid">
@@ -878,25 +839,6 @@
               <span data-i18n="ed2.posterBtn">View Call for Papers Poster</span>
             </a>
           </div>
-        </div>
-
-        <div class="hero-slider-controls" role="group" aria-label="Istanbul background photos">
-          <button type="button" class="hero-inline-arrow" data-hero-step="-1" aria-label="Previous Istanbul photo">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="15 18 9 12 15 6"></polyline>
-            </svg>
-          </button>
-          <div class="hero-slider-dots">
-            <button type="button" class="hero-dot is-active" data-slide-to="0" aria-label="Istanbul photo 1" aria-current="true"></button>
-            <button type="button" class="hero-dot" data-slide-to="1" aria-label="Istanbul photo 2"></button>
-            <button type="button" class="hero-dot" data-slide-to="2" aria-label="Istanbul photo 3"></button>
-          </div>
-          <span class="hero-slide-counter" id="istanbul-slide-counter" dir="ltr">1 / 3</span>
-          <button type="button" class="hero-inline-arrow" data-hero-step="1" aria-label="Next Istanbul photo">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="9 18 15 12 9 6"></polyline>
-            </svg>
-          </button>
         </div>
       </section>
 
@@ -1076,13 +1018,12 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand-col">
-          <div class="footer-logo-card">
+          <div class="footer-lockup">
             <img src="assets/images/isrf-logo.svg?v=2" alt="ISRF — Innovation for a Sustainable and Resilient Future" class="footer-isrf-logo">
+            <span class="footer-lockup-divider" aria-hidden="true"></span>
+            <img src="assets/images/logo-encg-fes.png?v=2" alt="Université Sidi Mohamed Ben Abdellah — ENCG Fès" class="footer-inst-logo">
           </div>
           <p class="footer-desc" data-i18n="footer.desc">1st International Conference on Innovation for a Sustainable and Resilient Future — ENCG of Fez, USMBA, Morocco.</p>
-          <div class="footer-inst-logos">
-            <div class="footer-inst-pill"><img src="assets/images/logo-encg-fes.png?v=2" alt="Université Sidi Mohamed Ben Abdellah — ENCG Fès"></div>
-          </div>
         </div>
 
         <div class="footer-links-col">
@@ -1091,7 +1032,7 @@
             <li><a href="/" data-nav-target="home" data-i18n="nav.home">Home</a></li>
             <li><a href="/about" data-nav-target="about" data-i18n="nav.about">About</a></li>
             <li><a href="/speakers" data-nav-target="speakers" data-i18n="nav.speakers">Speakers</a></li>
-            <li><a href="/submission-process" data-nav-target="submission-process" data-i18n="nav.submission">Submission Process</a></li>
+            <li><a href="/submission-process" data-nav-target="submission-process" data-i18n="nav.submission">Call for Papers</a></li>
             <li><a href="/committees" data-nav-target="committees" data-i18n="nav.committees">Committees</a></li>
             <li><a href="/edition-2-istanbul" data-nav-target="edition-2-istanbul" data-i18n="nav.edition2">2nd Edition (Istanbul)</a></li>
           </ul>
@@ -1175,6 +1116,6 @@
     <span data-i18n="a11y.topShort">Top</span>
   </button>
 
-  <script src="main.js?v=16"></script>
+  <script src="main.js?v=17"></script>
 </body>
 </html>

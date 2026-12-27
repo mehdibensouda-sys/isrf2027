@@ -18,11 +18,10 @@
       "nav.home": "Home",
       "nav.about": "About",
       "nav.speakers": "Speakers",
-      "nav.submission": "Submission Process",
+      "nav.submission": "Call for Papers",
       "nav.committees": "Committees",
       "nav.registration": "Registration",
-      "nav.location": "Location",
-      "nav.awards": "Awards",
+      "nav.location": "Venue",
       "nav.partners": "Partners",
       "nav.cmt": "CMT Statement",
       "nav.edition2": "2nd Edition (Istanbul)",
@@ -109,7 +108,7 @@
 
       "topics.title": "Thematics",
       "topics.lead": "Submissions are invited across the following three core research topics:",
-      "topics.t1.title": "TOPIC I: RENEWABLE ENERGY",
+      "topics.t1.title": "Topic I — Renewable Energy",
       "topics.t1.i1": "Solar energy",
       "topics.t1.i2": "Biomass",
       "topics.t1.i3": "Wind",
@@ -119,7 +118,7 @@
       "topics.t1.i7": "Materials for renewable energy",
       "topics.t1.i8": "Energy storage",
       "topics.t1.i9": "Energy management in smart grids and power quality",
-      "topics.t2.title": "TOPIC II: WATER",
+      "topics.t2.title": "Topic II — Water",
       "topics.t2.i1": "Desalination",
       "topics.t2.i2": "Management of water for agriculture",
       "topics.t2.i3": "Treatment of used water",
@@ -130,7 +129,7 @@
       "topics.t2.i8": "Pumped storage in water-energy nexus",
       "topics.t2.i9": "Materials for improving water security",
       "topics.t2.i10": "Water-Energy-Food-Ecosystems Nexus (WEFE)",
-      "topics.t3.title": "TOPIC III: NEW TECHNOLOGIES",
+      "topics.t3.title": "Topic III — New Technologies",
       "topics.t3.i1": "Artificial intelligence",
       "topics.t3.i2": "IoT",
       "topics.t3.i3": "Computer science",
@@ -182,12 +181,6 @@
       "loc.accom.medina.title": "Traditional Riads · Historic Medina",
       "loc.accom.medina.dist": "~15–25 min by taxi",
       "loc.accom.medina.text": "For an authentic cultural stay, participants may choose a traditional Moroccan riad inside the UNESCO-listed Old Medina of Fez (Fez el-Bali). Please note that the Medina is pedestrian-only; taxis drop off and pick up at the main gates (such as Bab Bou Jeloud or R'cif).",
-
-      "awards.title": "Awards",
-      "awards.a1.title": "Best Oral Presentation Award",
-      "awards.a1.text": "Presented to the best oral presentation delivered during the conference technical sessions.",
-      "awards.a3.title": "Best Innovation Paper Award",
-      "awards.a3.text": "Presented to an original full-length paper selected by the committee for its contribution to sustainability and resilience.",
 
       "partners.eyebrow": "Academic Collaboration",
       "partners.title": "Partners",
@@ -263,11 +256,10 @@
       "nav.home": "الرئيسية",
       "nav.about": "حول المؤتمر",
       "nav.speakers": "المتحدثون",
-      "nav.submission": "مسار الإرسال",
+      "nav.submission": "الدعوة للأوراق",
       "nav.committees": "اللجان",
       "nav.registration": "التسجيل",
-      "nav.location": "الموقع",
-      "nav.awards": "الجوائز",
+      "nav.location": "المقر",
       "nav.partners": "الشركاء",
       "nav.cmt": "بيان CMT",
       "nav.edition2": "النسخة الثانية (إسطنبول)",
@@ -354,7 +346,7 @@
 
       "topics.title": "المحاور العلمية",
       "topics.lead": "تُرحب اللجنة العلمية بالمساهمات البحثية ضمن المحاور الثلاثة التالية:",
-      "topics.t1.title": "المحور الأول: الطاقات المتجددة",
+      "topics.t1.title": "المحور الأول — الطاقات المتجددة",
       "topics.t1.i1": "الطاقة الشمسية",
       "topics.t1.i2": "الكتلة الحيوية",
       "topics.t1.i3": "طاقة الرياح",
@@ -364,7 +356,7 @@
       "topics.t1.i7": "مواد الطاقات المتجددة",
       "topics.t1.i8": "تخزين الطاقة",
       "topics.t1.i9": "تدبير الطاقة في الشبكات الذكية وجودة الطاقة",
-      "topics.t2.title": "المحور الثاني: المياه",
+      "topics.t2.title": "المحور الثاني — المياه",
       "topics.t2.i1": "تحلية المياه",
       "topics.t2.i2": "تدبير المياه للفلاحة",
       "topics.t2.i3": "معالجة المياه المستعملة",
@@ -375,7 +367,7 @@
       "topics.t2.i8": "التخزين بالضخ ضمن رابط الماء والطاقة",
       "topics.t2.i9": "مواد لتعزيز الأمن المائي",
       "topics.t2.i10": "الرابط بين الماء والطاقة والغذاء والنظم البيئية (WEFE)",
-      "topics.t3.title": "المحور الثالث: التكنولوجيات الحديثة",
+      "topics.t3.title": "المحور الثالث — التكنولوجيات الحديثة",
       "topics.t3.i1": "الذكاء الاصطناعي",
       "topics.t3.i2": "إنترنت الأشياء (IoT)",
       "topics.t3.i3": "علوم الحاسوب",
@@ -427,12 +419,6 @@
       "loc.accom.medina.title": "رياضات تقليدية · المدينة العتيقة",
       "loc.accom.medina.dist": "~15–25 دقيقة بسيارة الأجرة",
       "loc.accom.medina.text": "لخوض تجربة تاريخية وثقافية أصيلة، يمكن اختيار الإقامة في رياض مغربي تقليدي داخل المدينة العتيقة لفاس (فاس البالي، المصنفة ضمن التراث العالمي لليونسكو). ونظراً لكون المدينة العتيقة مخصصة للراجلين، تتوقف سيارات الأجرة عند الأبواب الرئيسية (مثل باب بوجلود أو الرصيف).",
-
-      "awards.title": "الجوائز",
-      "awards.a1.title": "جائزة أفضل عرض شفوي",
-      "awards.a1.text": "تُمنح لأفضل عرض شفوي يُقدَّم خلال الجلسات التقنية للمؤتمر.",
-      "awards.a3.title": "جائزة أفضل ورقة ابتكارية",
-      "awards.a3.text": "تُمنح لورقة بحثية أصلية كاملة تختارها اللجنة لإسهامها في مجالي الاستدامة والمرونة.",
 
       "partners.eyebrow": "التعاون الأكاديمي",
       "partners.title": "الشركاء",
@@ -508,11 +494,10 @@
       "nav.home": "Accueil",
       "nav.about": "À propos",
       "nav.speakers": "Conférenciers",
-      "nav.submission": "Soumission",
+      "nav.submission": "Appel à communications",
       "nav.committees": "Comités",
       "nav.registration": "Inscription",
       "nav.location": "Lieu",
-      "nav.awards": "Prix",
       "nav.partners": "Partenaires",
       "nav.cmt": "Déclaration CMT",
       "nav.edition2": "2e Édition (Istanbul)",
@@ -599,7 +584,7 @@
 
       "topics.title": "Thématiques",
       "topics.lead": "Les soumissions sont attendues dans les trois thématiques de recherche suivantes :",
-      "topics.t1.title": "THÈME I : ÉNERGIES RENOUVELABLES",
+      "topics.t1.title": "Thème I — Énergies renouvelables",
       "topics.t1.i1": "Énergie solaire",
       "topics.t1.i2": "Biomasse",
       "topics.t1.i3": "Éolien",
@@ -609,7 +594,7 @@
       "topics.t1.i7": "Matériaux pour les énergies renouvelables",
       "topics.t1.i8": "Stockage d’énergie",
       "topics.t1.i9": "Gestion de l’énergie dans les smart grids et qualité de puissance",
-      "topics.t2.title": "THÈME II : EAU",
+      "topics.t2.title": "Thème II — Eau",
       "topics.t2.i1": "Dessalement",
       "topics.t2.i2": "Gestion de l’eau agricole",
       "topics.t2.i3": "Traitement des eaux usées",
@@ -620,7 +605,7 @@
       "topics.t2.i8": "Stockage par pompage dans le nexus eau-énergie",
       "topics.t2.i9": "Matériaux pour améliorer la sécurité hydrique",
       "topics.t2.i10": "Nexus Eau-Énergie-Alimentation-Écosystèmes (WEFE)",
-      "topics.t3.title": "THÈME III : NOUVELLES TECHNOLOGIES",
+      "topics.t3.title": "Thème III — Nouvelles technologies",
       "topics.t3.i1": "Intelligence artificielle",
       "topics.t3.i2": "IoT",
       "topics.t3.i3": "Informatique",
@@ -672,12 +657,6 @@
       "loc.accom.medina.title": "Riads traditionnels · Ancienne Médina",
       "loc.accom.medina.dist": "~15–25 min en taxi",
       "loc.accom.medina.text": "Pour vivre pleinement l’expérience historique de Fès, les participants peuvent opter pour un riad traditionnel au cœur de l’ancienne Médina (Fès el-Bali, classée UNESCO). La Médina étant piétonne, les taxis déposent aux principales portes (ex. Bab Bou Jeloud ou R’cif).",
-
-      "awards.title": "Prix",
-      "awards.a1.title": "Prix de la meilleure présentation orale",
-      "awards.a1.text": "Décerné à la meilleure présentation orale réalisée durant les sessions techniques de la conférence.",
-      "awards.a3.title": "Prix du meilleur article d’innovation",
-      "awards.a3.text": "Décerné à un article complet original retenu par le comité pour sa contribution à la durabilité et à la résilience.",
 
       "partners.eyebrow": "Collaboration académique",
       "partners.title": "Partenaires",
@@ -753,7 +732,6 @@
     "committees",
     "registration",
     "location",
-    "awards",
     "cmt-statement"
   ];
 
@@ -851,7 +829,6 @@
     committees: "nav.committees",
     registration: "nav.registration",
     location: "nav.location",
-    awards: "nav.awards",
     partners: "nav.partners",
     "cmt-statement": "nav.cmt",
     [EDITION_2_ID]: "nav.edition2"
@@ -1098,9 +1075,7 @@
     resetTimer();
   }
 
-  initHeroCarousel("home", "edition-1");
   initHeroCarousel("location", "edition-1");
-  initHeroCarousel("workshop-hero", "edition-2");
 
   /* ---------------- Keynote Speaker Full Biography Modal (No Contact Info) ---------------- */
   const SPEAKER_BIOS = {
@@ -1328,7 +1303,7 @@
 
   // Block right-click save/open menu on person portraits only (poster stays clickable)
   document.addEventListener("contextmenu", (e) => {
-    if (e.target.closest(".speaker-photo-wrap, .speaker-modal-photo-wrap, .chair-photo-wrap")) {
+    if (e.target.closest(".speaker-photo-wrap, .speaker-modal-photo-wrap, .chair-photo-wrap, .portal-speaker-thumb")) {
       e.preventDefault();
     }
   });
